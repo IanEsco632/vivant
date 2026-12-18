@@ -124,7 +124,7 @@ export default function App() {
 
     switch (pagina) {
       case 'productos':
-        return <Catalogo key={hash} categoriaInicial={Object.hasOwn(categorias, seccion) ? seccion : 'todas'} onAgregar={agregar} />
+        return <Catalogo carrito={carrito} key={hash} categoriaInicial={Object.hasOwn(categorias, seccion) ? seccion : 'todas'} onAgregar={agregar} />
       case 'producto':
         return <Detalle key={hash} bebida={bebida} onAgregar={agregarDesdeDetalle} />
       case 'carrito':
@@ -134,13 +134,13 @@ export default function App() {
       case 'confirmacion':
         return <Confirmacion pedido={pedido} />
       case 'buscar':
-        return <Buscar key={hash} onAgregar={agregar} />
+        return <Buscar carrito={carrito} key={hash} onAgregar={agregar} />
       case 'cuenta':
         return <Cuenta />
       case 'ayuda':
         return <Ayuda key={hash} seccion={seccion} />
       default:
-        return <Inicio bebidas={bebidas} key={hash} onAgregar={agregar} />
+        return <Inicio carrito={carrito} bebidas={bebidas} key={hash} onAgregar={agregar} />
     }
   }
 

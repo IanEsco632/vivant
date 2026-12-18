@@ -7,7 +7,7 @@ import Seccion from './Seccion.jsx'
 import { categorias } from '../data/bebidas.js'
 import e from './Inicio.module.css'
 
-export default function Inicio({ bebidas, onAgregar }) {
+export default function Inicio({ carrito, bebidas, onAgregar }) {
   const [categoria, setCategoria] = useState('todas')
   const lista = bebidas.filter(bebida => categoria === 'todas' || bebida.categoria === categoria)
 
@@ -48,7 +48,7 @@ export default function Inicio({ bebidas, onAgregar }) {
         accion={<Enlace destino="#productos" clase="segundo ancho-160">Ver todos</Enlace>}
       >
         <Filtros opciones={categorias} activo={categoria} onChange={setCategoria} />
-        <Productos lista={lista} onAgregar={onAgregar} amplia vitrina />
+        <Productos carrito={carrito} lista={lista} onAgregar={onAgregar} amplia vitrina />
       </Seccion>
       <Seccion
         promocion

@@ -6,7 +6,7 @@ import Titulo from './Titulo.jsx'
 import { filtrarBebidas } from '../data/bebidas.js'
 import e from './Buscar.module.css'
 
-export default function Buscar({ onAgregar }) {
+export default function Buscar({ carrito, onAgregar }) {
   const [buscar, setBuscar] = useState('')
   return (
     <div className={e.contenedorPagina}>
@@ -16,7 +16,7 @@ export default function Buscar({ onAgregar }) {
         <Campo id="buscar-bebida" type="search" placeholder="Por ejemplo, limón" value={buscar}
           onChange={(evento) => setBuscar(evento.target.value)}>Bebida</Campo>
       </div>
-      <Productos lista={filtrarBebidas({ buscar })} onAgregar={onAgregar} amplia />
+      <Productos carrito={carrito} lista={filtrarBebidas({ buscar })} onAgregar={onAgregar} amplia />
     </div>
   )
 }
