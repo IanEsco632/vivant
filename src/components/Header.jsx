@@ -2,9 +2,9 @@ import estilos from './Header.module.css'
 
 export default function Header({ cantidad }) {
   return (
-    <div className={estilos.cabecera}>
+    <header className={estilos.cabecera}>
       <div className={estilos.aviso}>Tu próxima pausa empieza con algo fresco.</div>
-      <header>
+      <div className={estilos.barra}>
         <a href="#inicio" className={estilos.marca} aria-label="Vivant, inicio">vivant</a>
         <nav className={estilos.menu} aria-label="Principal">
           <a className="solo-desktop" href="#inicio">Inicio</a>
@@ -22,7 +22,7 @@ export default function Header({ cantidad }) {
             <span>Carrito · {cantidad}</span>
           </a>
         </div>
-      </header>
-    </div>
+      </div>
+    </header>
   )
 }
