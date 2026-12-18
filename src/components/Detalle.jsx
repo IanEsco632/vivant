@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import Cantidad from './Cantidad.jsx'
 import Miga from './Miga.jsx'
-import { bebidas, buscarBebida, categorias, detalleFormato, foto, moneda } from '../bebidas.js'
+import { bebidas, buscarBebida, categorias, detalleFormato, foto, moneda } from '../data/bebidas.js'
 import e from './Detalle.module.css'
 
 export default function Detalle({ bebida, onAgregar }) {

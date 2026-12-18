@@ -3,12 +3,13 @@ import Filtros from './Filtros.jsx'
 import Productos from './Productos.jsx'
 import Compacto from './Compacto.jsx'
 import Enlace from './Enlace.jsx'
-import { filtrarBebidas } from '../bebidas.js'
+import Seccion from './Seccion.jsx'
+import { categorias } from '../data/bebidas.js'
 import e from './Inicio.module.css'
 
-export default function Inicio({ onAgregar }) {
+export default function Inicio({ bebidas, onAgregar }) {
   const [categoria, setCategoria] = useState('todas')
-  const lista = filtrarBebidas({ categoria, inicio: true })
+  const lista = bebidas.filter(bebida => categoria === 'todas' || bebida.categoria === categoria)
 
   return (
     <div className={`contenedor ${e.inicio}`}>
@@ -41,25 +42,24 @@ export default function Inicio({ onAgregar }) {
         <div><h2>02&nbsp; Compra a tu manera</h2><p>Por unidad o en packs para compartir.</p></div>
         <div><h2>03&nbsp; Recíbela y disfruta</h2><p>Consulta la entrega en tu dirección.</p></div>
       </section>
-      <section className={e.vitrina} id="vitrina" tabIndex={-1}>
-        <div className={e['vitrina-encabezado']}>
-          <div>
-            <h2><Compacto escritorio="Encuentra tu frescura">Encuentra tu favorita</Compacto></h2>
-            <p><Compacto escritorio="Un favorito para cada momento.">Una bebida para cada plan.</Compacto></p>
-          </div>
-          <Enlace destino="#productos" clase="segundo ancho-160 solo-desktop">Ver todos</Enlace>
-        </div>
-        <Filtros inicio activo={categoria} onChange={setCategoria} />
+      <div id="vitrina" tabIndex={-1}>
+      <Seccion
+        title="Encuentra tu frescura"
+        descripcion="Un favorito para cada momento."
+        accion={<Enlace destino="#productos" clase="segundo ancho-160">Ver todos</Enlace>}
+      >
+        <Filtros opciones={categorias} activo={categoria} onChange={setCategoria} />
         <Productos lista={lista} onAgregar={onAgregar} amplia vitrina />
-      </section>
-      <section className={e.promocion}>
-        <div>
-          <p className="sobre solo-desktop">MÁS MOMENTOS PARA COMPARTIR</p>
-          <h2><Compacto escritorio="Tu semana, bien acompañada.">Comparte la frescura.</Compacto></h2>
-          <p className="muted"><Compacto escritorio="Descubre los packs y ten tu bebida favorita a mano.">Packs para tu hogar o tu próxima reunión.</Compacto></p>
-        </div>
-        <Enlace destino="#productos/pack" clase="ancho-210"><Compacto escritorio="Explorar packs">Ver packs</Compacto></Enlace>
-      </section>
+      </Seccion>
+      </div>
+      <Seccion
+        promocion
+        title="Tu semana, bien acompañada."
+        descripcion="Descubre los packs y ten tu bebida favorita a mano."
+        accion={<Enlace destino="#productos/pack">Explorar packs</Enlace>}
+      >
+        <p className={e.etiqueta}>Más momentos para compartir</p>
+      </Seccion>
     </div>
   )
 }

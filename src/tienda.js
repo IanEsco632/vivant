@@ -1,4 +1,4 @@
-import { buscarBebida, entregar } from './bebidas.js'
+import { buscarBebida, entregar } from './data/bebidas.js'
 
 const claveCarrito = 'vivant-carrito-v1'
 const clavePedido = 'vivant-pedido-v1'

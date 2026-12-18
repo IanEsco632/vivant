@@ -1,7 +1,7 @@
 import Compacto from './Compacto.jsx'
 import Enlace from './Enlace.jsx'
 import Titulo from './Titulo.jsx'
-import { entregar, moneda } from '../bebidas.js'
+import { entregar, moneda } from '../data/bebidas.js'
 import e from './Confirmacion.module.css'
 
 export default function Confirmacion({ pedido }) {

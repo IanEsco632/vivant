@@ -1,6 +1,6 @@
 import Compacto from './Compacto.jsx'
 import Enlace from './Enlace.jsx'
-import { entregar, moneda } from '../bebidas.js'
+import { entregar, moneda } from '../data/bebidas.js'
 import e from './Resumen.module.css'
 
 export default function Resumen({ lineas, compra = false }) {

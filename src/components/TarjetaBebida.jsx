@@ -1,15 +1,14 @@
 import { useId, useState } from 'react'
-import { categorias, detalle, foto, moneda, presentacion } from '../bebidas.js'
+import { categorias, detalle, foto, moneda, presentacion } from '../data/bebidas.js'
 import Compacto from './Compacto.jsx'
-import estilos from './MenuItem.module.css'
+import estilos from './TarjetaBebida.module.css'
 
-export default function MenuItem({ menuItem: bebida, onAgregar }) {
+export default function TarjetaBebida({ bebida, onAgregar }) {
   const titulo = useId()
   const [confirmacion, setConfirmacion] = useState('')
   const { id, nombre, corto, categoria, base, ml, precio } = bebida
 
   function handleAgregar() {
-    console.log('Agregar al pedido:', bebida)
     const mensaje = onAgregar(id)
     setConfirmacion(mensaje)
   }

@@ -1,13 +1,17 @@
-import Menu from './Menu.jsx'
-import MenuItem from './MenuItem.jsx'
-import estilos from './Menu.module.css'
+import TarjetaBebida from './TarjetaBebida.jsx'
+import estilos from './Productos.module.css'
 
 export default function Productos({ lista, onAgregar, amplia = false, vitrina = false }) {
+  const clase = [estilos.productos, amplia && estilos['cuadrilla-inicio'], vitrina && estilos.vitrina].filter(Boolean).join(' ')
+  if (!lista.length) return <p role="status" className={estilos['sin-resultados']}>No encontramos bebidas con esos filtros.</p>
+
   return (
-    <Menu amplia={amplia} vitrina={vitrina}>
-      {lista.length
-        ? lista.map((bebida) => <MenuItem key={bebida.id} menuItem={bebida} onAgregar={onAgregar} />)
-        : <p className={estilos['sin-resultados']}>No encontramos bebidas con esos filtros.</p>}
-    </Menu>
+    <ul className={clase}>
+      {lista.map(bebida => (
+        <li key={bebida.id}>
+          <TarjetaBebida bebida={bebida} onAgregar={onAgregar} />
+        </li>
+      ))}
+    </ul>
   )
 }

@@ -30,18 +30,7 @@
 .pasos-inicio div { display: grid; gap: 16px; }
 .pasos-inicio h2 { font-size: 17px; }
 .pasos-inicio p { color: var(--muted); font-size: 14px; }
-.vitrina, .vitrina-encabezado > div { display: grid; gap: 24px; }
-.vitrina-encabezado { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
-.vitrina-encabezado > div { gap: 8px; }
-.vitrina-encabezado h2 { font-size: 36px; }
-.vitrina-encabezado p { color: var(--muted); }
-
-.promocion {
-  display: flex; justify-content: space-between; align-items: center; gap: 24px;
-  padding: 32px; border-radius: var(--radio); background: var(--orange);
-}
-.promocion > div { display: grid; gap: 12px; }
-.promocion h2 { font-size: 32px; }
+.etiqueta { font-size: .75rem; font-weight: 700; text-transform: uppercase; }
 
 @media (min-width: 701px) and (max-width: 900px) {
   .hero-texto :global(.acciones) { gap: 8px; }
@@ -63,12 +52,6 @@
   .hero-fotos .toronja { left: 68.027%; top: 24.074%; width: 28.571%; height: 77.778%; transform: rotate(12deg); }
   .vitrina { gap: 12px; }
   .vitrina-encabezado > div { gap: 12px; }
-  .vitrina-encabezado h2 { font-size: 27px; }
-  .vitrina-encabezado p { font-size: 15px; }
-  .promocion { flex-direction: column; align-items: stretch; gap: 16px; padding: 24px; }
-  .promocion > div { gap: 16px; }
-  .promocion h2 { font-size: 24px; }
-  .promocion :global(.muted) { font-size: 15px; }
 }
 
 @media (max-width: 350px) {

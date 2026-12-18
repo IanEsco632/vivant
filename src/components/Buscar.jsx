@@ -3,7 +3,7 @@ import Productos from './Productos.jsx'
 import Campo from './Campo.jsx'
 import Miga from './Miga.jsx'
 import Titulo from './Titulo.jsx'
-import { filtrarBebidas } from '../bebidas.js'
+import { filtrarBebidas } from '../data/bebidas.js'
 import e from './Buscar.module.css'
 
 export default function Buscar({ onAgregar }) {

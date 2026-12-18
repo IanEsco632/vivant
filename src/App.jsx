@@ -11,7 +11,7 @@ import Confirmacion from './components/Confirmacion.jsx'
 import Buscar from './components/Buscar.jsx'
 import Cuenta from './components/Cuenta.jsx'
 import Ayuda from './components/Ayuda.jsx'
-import { buscarBebida, categorias } from './bebidas.js'
+import { bebidas, buscarBebida, categorias } from './data/bebidas.js'
 import { cargarCarrito, cargarPedido, guardarCarrito, guardarPedido, obtenerLineas } from './tienda.js'
 
 const nombresPagina = {
@@ -139,7 +139,7 @@ export default function App() {
       case 'ayuda':
         return <Ayuda key={hash} seccion={seccion} />
       default:
-        return <Inicio key={hash} onAgregar={agregar} />
+        return <Inicio bebidas={bebidas} key={hash} onAgregar={agregar} />
     }
   }
 

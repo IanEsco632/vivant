@@ -1,5 +1,5 @@
 import Cantidad from './Cantidad.jsx'
-import { detalle, foto, moneda, presentacion } from '../bebidas.js'
+import { detalle, foto, moneda, presentacion } from '../data/bebidas.js'
 import e from './LineaCarrito.module.css'
 
 export default function LineaCarrito({ linea, onCantidad, onEliminar, refEliminar }) {

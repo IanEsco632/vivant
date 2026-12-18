@@ -1,0 +1,13 @@
+.vitrina { display: grid; gap: 24px; }
+.encabezado { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+.encabezado > div { display: grid; gap: 8px; }
+.encabezado h2 { font-size: clamp(1.6rem, 3vw, 2.25rem); }
+.descripcion { color: var(--muted); }
+.promocion { padding: 32px; border-radius: var(--radio); background: var(--orange); }
+.promocion h2 { font-size: clamp(1.5rem, 3vw, 2rem); }
+@media (max-width: 700px) {
+  .vitrina { gap: 16px; }
+  .vitrina .encabezado > a { display: none; }
+  .promocion { padding: 24px; }
+  .promocion .encabezado { flex-direction: column; align-items: stretch; }
+}

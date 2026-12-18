@@ -3,7 +3,7 @@ import Filtros from './Filtros.jsx'
 import Productos from './Productos.jsx'
 import Miga from './Miga.jsx'
 import Titulo from './Titulo.jsx'
-import { filtrarBebidas } from '../bebidas.js'
+import { categorias, filtrarBebidas } from '../data/bebidas.js'
 import e from './Catalogo.module.css'
 
 const compras = [['todas', 'Todas las presentaciones'], ['unidad', 'Por unidad'], ['pack', 'Packs']]
@@ -27,7 +27,7 @@ export default function Catalogo({ categoriaInicial, onAgregar }) {
     <div className="contenedor pagina">
       <Miga enlaces={ [['Productos']] } />
       <Titulo sobre="NUESTRO CATÁLOGO" encabezado="Tu favorita está aquí.">Encuentra la bebida que acompaña tu ritmo.</Titulo>
-      <Filtros activo={categoria} onChange={setCategoria} />
+      <Filtros opciones={categorias} activo={categoria} onChange={setCategoria} />
       <div className={e['catalogo-barra']}>
         <strong role="status">{lista.length} {lista.length === 1 ? 'producto' : 'productos'}</strong>
         <label className={e.orden}>

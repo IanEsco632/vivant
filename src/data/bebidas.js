@@ -35,13 +35,12 @@ const ordenar = {
 }
 
 export function filtrarBebidas({
-  categoria = 'todas', inicio = false, compra = 'todas', tamanos = [], buscar = '', orden = 'destacados',
+  categoria = 'todas', compra = 'todas', tamanos = [], buscar = '', orden = 'destacados',
 } = {}) {
   const consulta = normalizarTexto(buscar.trim())
   const lista = bebidas.filter((bebida) => {
     const volumen = bebida.ml * (bebida.base ? 6 : 1)
     return (categoria === 'todas' || bebida.categoria === categoria)
-      && (!inicio || categoria !== 'todas' || !bebida.base)
       && (compra === 'todas' || (compra === 'pack') === Boolean(bebida.base))
       && (!tamanos.length || tamanos.includes(volumen <= 625 ? 'hasta' : 'mas'))
       && normalizarTexto(bebida.nombre + ' ' + categorias[bebida.categoria]).includes(consulta)
