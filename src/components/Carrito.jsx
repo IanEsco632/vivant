@@ -39,7 +39,7 @@ export default function Carrito({ lineas, onCantidad, onEliminar, onVaciar }) {
   }
 
   return (
-    <div className={`contenedor pagina ${e['pagina-carrito']}`}>
+    <div className={e['pagina-carrito']}>
       <Miga enlaces={ [['Carrito']] } />
       <Titulo sobre="TU COMPRA" encabezado={<Compacto escritorio="Un paso más hacia la frescura.">Tu carrito</Compacto>}>
         <Compacto escritorio="Revisa tus productos antes de continuar.">Revisa tus productos.</Compacto>
@@ -89,7 +89,7 @@ export default function Carrito({ lineas, onCantidad, onEliminar, onVaciar }) {
                 </button>
               )}
             </div>
-            <div className={`${e['carrito-continuar']} solo-desktop`}>
+            <div className={e['carrito-continuar']}>
               <Enlace destino="#productos" clase="segundo ancho-230">Seguir comprando</Enlace>
               <span className={e.mutedPequeno}>{lineas.length} {lineas.length === 1 ? 'producto' : 'productos'} en tu carrito</span>
             </div>
@@ -102,7 +102,7 @@ export default function Carrito({ lineas, onCantidad, onEliminar, onVaciar }) {
           <Enlace destino="#productos" clase={`segundo a-lo-ancho ${e['seguir-movil']}`}>Seguir comprando</Enlace>
         </div>
       ) : (
-        <div className={`panel ${e.vacio}`} tabIndex={-1} ref={vacio}>
+        <div className={e.vacio} tabIndex={-1} ref={vacio}>
           <h2>Tu carrito está vacío.</h2>
           <p>Agrega tus bebidas favoritas para continuar.</p>
           <Enlace destino="#productos" clase="ancho-210">Explorar bebidas</Enlace>
