@@ -109,6 +109,11 @@ export default function App() {
     setEstado(`${buscarBebida(id).nombre} se eliminó del carrito.`)
   }
 
+  function vaciarCarrito() {
+    setCarrito({})
+    setEstado('Se vació el carrito.')
+  }
+
   function confirmar(evento) {
     evento.preventDefault()
     const datos = new FormData(evento.currentTarget)
@@ -128,7 +133,7 @@ export default function App() {
       case 'producto':
         return <Detalle key={hash} bebida={bebida} onAgregar={agregarDesdeDetalle} />
       case 'carrito':
-        return <Carrito lineas={lineas} onCantidad={cambiarCantidad} onEliminar={eliminar} />
+        return <Carrito lineas={lineas} onCantidad={cambiarCantidad} onEliminar={eliminar} onVaciar={vaciarCarrito} />
       case 'compra':
         return <Compra lineas={lineas} onConfirmar={confirmar} />
       case 'confirmacion':

@@ -1,4 +1,4 @@
-import { useRef } from 'react'
+import { useRef, useState } from 'react'
 import LineaCarrito from './LineaCarrito.jsx'
 import Resumen from './Resumen.jsx'
 import Compacto from './Compacto.jsx'
@@ -7,9 +7,12 @@ import Miga from './Miga.jsx'
 import Titulo from './Titulo.jsx'
 import e from './Carrito.module.css'
 
-export default function Carrito({ lineas, onCantidad, onEliminar }) {
+export default function Carrito({ lineas, onCantidad, onEliminar, onVaciar }) {
+  const [confirmandoVaciado, setConfirmandoVaciado] = useState(false)
   const botonesEliminar = useRef(new Map())
   const vacio = useRef(null)
+  const botonVaciar = useRef(null)
+  const botonCancelarVaciado = useRef(null)
 
   function eliminar(id) {
     const indice = lineas.findIndex(({ bebida }) => bebida.id === id)
@@ -17,6 +20,22 @@ export default function Carrito({ lineas, onCantidad, onEliminar }) {
     onEliminar(id)
     if (vecina) botonesEliminar.current.get(vecina.bebida.id)?.focus()
     else requestAnimationFrame(() => vacio.current?.focus())
+  }
+
+  function abrirConfirmacionVaciado() {
+    setConfirmandoVaciado(true)
+    requestAnimationFrame(() => botonCancelarVaciado.current?.focus())
+  }
+
+  function cancelarVaciado() {
+    setConfirmandoVaciado(false)
+    requestAnimationFrame(() => botonVaciar.current?.focus())
+  }
+
+  function confirmarVaciado() {
+    setConfirmandoVaciado(false)
+    onVaciar()
+    requestAnimationFrame(() => vacio.current?.focus())
   }
 
   return (
@@ -36,6 +55,39 @@ export default function Carrito({ lineas, onCantidad, onEliminar }) {
                     else botonesEliminar.current.delete(linea.bebida.id)
                   }} />
               ))}
+            </div>
+            <div className={e.accionesVaciado}>
+              {confirmandoVaciado ? (
+                <div className={e.confirmacionVaciado} role="group" aria-label="Confirmar vaciado del carrito">
+                  <p>¿Seguro que deseas vaciar todo el carrito?</p>
+                  <div className={e.botonesConfirmacion}>
+                    <button
+                      ref={botonCancelarVaciado}
+                      type="button"
+                      className={e.botonCancelar}
+                      onClick={cancelarVaciado}
+                    >
+                      Cancelar
+                    </button>
+                    <button
+                      type="button"
+                      className={e.botonConfirmarVaciar}
+                      onClick={confirmarVaciado}
+                    >
+                      Sí, vaciar carrito
+                    </button>
+                  </div>
+                </div>
+              ) : (
+                <button
+                  ref={botonVaciar}
+                  type="button"
+                  className={e.botonVaciar}
+                  onClick={abrirConfirmacionVaciado}
+                >
+                  Vaciar carrito
+                </button>
+              )}
             </div>
             <div className={`${e['carrito-continuar']} solo-desktop`}>
               <Enlace destino="#productos" clase="segundo ancho-230">Seguir comprando</Enlace>

@@ -13,3 +13,87 @@
 .compraColumnas { composes: compra-columnas from global; }
 .mutedPequeno { composes: muted pequeno from global; }
 .panelMentaSoloDesktop { composes: panel menta solo-desktop from global; }
+
+.accionesVaciado {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.botonVaciar,
+.botonCancelar,
+.botonConfirmarVaciar {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 10px 18px;
+  border-radius: 12px;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.botonVaciar,
+.botonCancelar {
+  border: 1px solid var(--line);
+  background: var(--white);
+  color: var(--ink);
+}
+
+.botonVaciar:hover,
+.botonCancelar:hover {
+  background: var(--soft);
+}
+
+.confirmacionVaciado {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 16px;
+  width: 100%;
+  padding: 16px 20px;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: var(--orange);
+  color: var(--ink);
+}
+
+.confirmacionVaciado p {
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.botonesConfirmacion {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.botonConfirmarVaciar {
+  border: 1px solid transparent;
+  background: var(--ink);
+  color: var(--white);
+}
+
+.botonConfirmarVaciar:hover {
+  filter: brightness(0.91);
+}
+
+@media (max-width: 700px) {
+  .accionesVaciado {
+    justify-content: stretch;
+  }
+
+  .botonVaciar {
+    width: 100%;
+  }
+
+  .botonesConfirmacion {
+    width: 100%;
+  }
+
+  .botonCancelar,
+  .botonConfirmarVaciar {
+    flex: 1 1 auto;
+  }
+}
