@@ -1,6 +1,6 @@
 .linea a { text-decoration: none; }
 .linea a:hover { text-decoration: underline; }
-.linea { display: grid; grid-template-columns: 110px minmax(0, 340px) minmax(80px, 1fr); align-items: center; gap: 24px; padding: 24px; border: 1px solid var(--line); border-radius: var(--radio); background: var(--white); }
+.linea { display: grid; grid-template-columns: clamp(50px, 7vw, 110px) minmax(0, 340px) minmax(80px, 1fr); align-items: center; gap: 24px; padding: 24px; border: 1px solid var(--line); border-radius: var(--radio); background: var(--white); }
 .foto { display: grid; place-items: center; height: 126px; border-radius: 16px; background: var(--soft); }
 .linea img { width: 45px; height: 100px; object-fit: contain; }
 .datos, .acciones { display: grid; gap: 12px; }
@@ -21,7 +21,7 @@
   .descripcion { font-size: 13px; }
   .cantidad { display: flex; align-items: center; flex-wrap: wrap; gap: 6px; }
   .cantidad span { display: inline; font-size: 13px; }
-  .control { width: 76px; --cantidad-alto: 32px; --cantidad-boton: 24px; }
+  .control { width: 116px; --cantidad-alto: 42px; --cantidad-boton: 40px; }
   .acciones { grid-column: 3; grid-row: 2; place-self: end; gap: 4px; }
   .acciones strong { font-size: 19px; }
   .acciones button { font-size: 12px; }

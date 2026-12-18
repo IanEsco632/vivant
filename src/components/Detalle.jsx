@@ -38,7 +38,7 @@ export default function Detalle({ bebida, onAgregar }) {
           <strong className={e['detalle-precio']}>{moneda(seleccion.precio)}</strong>
           <p className={e.mutedPequeno}>{detalleFormato(seleccion)}</p>
           <div className={e['detalle-compra']}>
-            <Cantidad valor={cantidad} onChange={setCantidad} />
+            <Cantidad producto={seleccion.nombre} valor={cantidad} onChange={setCantidad} />
             <button type="button" className={e.boton} onClick={() => onAgregar(seleccion.id, cantidad)}>Agregar al carrito</button>
           </div>
           <p className={e.mutedAyudaNota}>Consulta disponibilidad y entrega al ingresar tu dirección.</p>

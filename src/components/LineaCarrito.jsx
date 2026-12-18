@@ -15,8 +15,8 @@ export default function LineaCarrito({ linea, onCantidad, onEliminar, refElimina
         <h3><a href={detalle(bebida)}>{bebida.nombre}</a></h3>
         <p className={e.descripcion}>{descripcion}</p>
         <div className={e.cantidad}>
-          <span>Cantidad: <output>{cantidad}</output></span>
-          <div className={e.control}><Cantidad valor={cantidad} onChange={(valor) => onCantidad(bebida.id, valor)} /></div>
+          <span>Cantidad</span>
+          <div className={e.control}><Cantidad producto={bebida.nombre} valor={cantidad} onChange={(valor) => onCantidad(bebida.id, valor)} /></div>
         </div>
       </div>
       <div className={e.acciones}>
