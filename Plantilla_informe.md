@@ -42,7 +42,7 @@ La siguiente tabla indica las revisiones asignadas. Los commits técnicos de la 
 | Integrante | Requisitos | Revisión asignada | Commit individual |
 |---|---|---|---|
 | IanEsco632 | R1, R3, R4 | Lista, nombre de la bebida y botón de agregar | Pendiente |
-| Josema-53 | R2, R5, R6 | Foco, selección y búsqueda sin resultados | Pendiente |
+| Josema-53 | R2, R5, R6 | Foco, selección, búsqueda sin resultados, limpiar búsqueda y contador de resultados | [bce5ecc](https://github.com/IanEsco632/vivant/commit/bce5ecc) |
 | DiegoAlcaciega10 | R4, R7 | Cantidad, persistencia y eliminación | Pendiente |
 
 El carrito debe conservar el resto de bebidas al cambiar una cantidad. El actualizador parte del estado anterior y modifica exclusivamente su copia.
@@ -66,13 +66,14 @@ Lighthouse obtuvo 100/100 en el inicio (CLI, Chrome aislado, sin extensiones). [
 | Filtros | Foco blanco sobre fondo claro | Contorno oscuro de 3 px. Tab y Mayús+Tab recorren las opciones. Espacio selecciona Agua mineral. [86390c2](https://github.com/IanEsco632/vivant/commit/86390c2) |
 | Header | El aviso quedaba fuera de una región | El encabezado incluye el aviso. El enlace anuncia «Carrito, 1 unidad». [6d53b5c](https://github.com/IanEsco632/vivant/commit/6d53b5c) |
 | Carrito | axe detectó un salto de h1 a h3 | Cada bebida tiene h2. Cero infracciones al repetir en ambos tamaños. [1297024](https://github.com/IanEsco632/vivant/commit/1297024) |
+| Buscar y Filtros (Josema-53) | Para borrar la consulta había que vaciar el campo a mano y no se indicaba cuántas bebidas coincidían | Botón «Limpiar búsqueda» que vacía la consulta y devuelve el foco al campo. Contador «N bebidas encontradas» con `aria-live="polite"`, calculado desde la lista filtrada y enlazado al campo con `aria-describedby`. «limon» muestra 3, «toronja» 1, «xyz» 0 y limpiar recupera las 6. En Inicio, Tab recorre las categorías y Espacio en Agua mineral deja dos tarjetas con un solo `aria-pressed="true"`. Sin errores en consola. [bce5ecc](https://github.com/IanEsco632/vivant/commit/bce5ecc) |
 
 ## 6. Pull requests y dificultades
 
 | Autor previsto | Revisor propuesto | PR, comentario, aprobación y fusión |
 |---|---|---|
 | IanEsco632 | Josema-53 | Pendiente |
-| Josema-53 | DiegoAlcaciega10 | Pendiente |
+| Josema-53 | DiegoAlcaciega10 | [PR #2](https://github.com/IanEsco632/vivant/pull/2) · Revisión pendiente |
 | DiegoAlcaciega10 | IanEsco632 | Pendiente |
 
 **Filas del carrito.** La altura fija de 100 px dejaba contenido fuera de las tarjetas en Figma. Con el alto automático se obtuvieron 176 px en escritorio y 134 px en móvil. La nueva revisión no detectó desbordes de las filas.
@@ -84,6 +85,7 @@ Lighthouse obtuvo 100/100 en el inicio (CLI, Chrome aislado, sin extensiones). [
 | Herramienta | Usuario | Uso y cambios |
 |---|---|---|
 | Codex | Ian Escobar | Análisis de la consigna, adaptación de la tienda React existente, cambios en Figma, depuración, pruebas y redacción del borrador. |
+| Claude Code | Josema-53 | Revisión y corrección del código de Buscar y Filtros, manejo de los PR y del versionamiento en Git y GitHub. |
 
 **Antes de entregar** · Completar el número y nombres, documentar aportes propios y enlazar los PR revisados. Actualizar el commit final y adjuntar las capturas de React DevTools con App y su estado, y de accesibilidad después de las fusiones. Comprobar los permisos del docente.
 
