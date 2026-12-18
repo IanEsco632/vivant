@@ -1,6 +1,6 @@
 # Mapa del diseño de Vivant a React
 
-Equipo de tres integrantes · Número y nombres por confirmar · [Inicio en Figma](https://www.figma.com/design/6bGLqbcCDFRimZ1cUWFeP6?node-id=2-402)
+Equipo de tres integrantes · Número por confirmar · [Inicio en Figma](https://www.figma.com/design/6bGLqbcCDFRimZ1cUWFeP6?node-id=2-402)
 
 ## 1. Pantalla
 
@@ -10,24 +10,24 @@ Equipo de tres integrantes · Número y nombres por confirmar · [Inicio en Figm
 
 ## 2. Componentes
 
-Reparto propuesto. A corresponde a Ian Escobar, B y C a sus compañeros. La tabla cubre el inicio y los controles de búsqueda. Las vistas secundarias de la tienda se conservan como apoyo.
+Responsables del taller por cuenta de GitHub. La tabla cubre el inicio y los controles de búsqueda. Las vistas secundarias de la tienda se conservan como apoyo.
 
 | Capa o función | Componente | Props | children | Se repite | Responsable |
 |---|---|---|---|---|---|
-| Tienda | App | ninguna | no | no | C |
-| Cabecera web | Header | cantidad: number | no | no | C |
-| Inicio | Inicio | onAgregar: function, bebidas: array | no | no | B |
-| Vitrina y promoción | Seccion | title: string, descripcion: string, accion: ReactNode, promocion: boolean | sí | dos | A |
-| Categorías | Filtros | activo: string, onChange: function, opciones: object | no | sí | B |
-| Cuadrícula | Productos | lista: array, onAgregar: function, amplia y vitrina: boolean | no | sí | A |
-| Tarjeta de bebida | TarjetaBebida | bebida: object, onAgregar: function | no | sí | A |
-| Texto adaptable | Compacto | escritorio: ReactNode | sí | sí | B |
-| Acción de navegación | Enlace | destino: string, clase: string | sí | sí | C |
-| Pie | Footer | ninguna | no | no | C |
-| Buscador | Buscar | onAgregar: function | no | no | B |
-| Entrada | Campo | atributos de input | sí | sí | B |
-| Título | Titulo | encabezado y sobre: string | sí | sí | B |
-| Navegación | Miga | enlaces: array | no | sí | C |
+| Tienda | App | ninguna | no | no | DiegoAlcaciega10 |
+| Cabecera web | Header | cantidad: number | no | no | DiegoAlcaciega10 |
+| Inicio | Inicio | onAgregar: function, bebidas: array | no | no | Josema-53 |
+| Vitrina y promoción | Seccion | id opcional: string, title: string, descripcion: string, accion: ReactNode, promocion: boolean | sí | dos | IanEsco632 |
+| Categorías | Filtros | activo: string, onChange: function, opciones: object | no | sí | Josema-53 |
+| Cuadrícula | Productos | lista: array, onAgregar: function, amplia y vitrina: boolean | no | sí | IanEsco632 |
+| Tarjeta de bebida | TarjetaBebida | bebida: object, onAgregar: function | no | sí | IanEsco632 |
+| Texto adaptable | Compacto | escritorio: ReactNode | sí | sí | Josema-53 |
+| Acción de navegación | Enlace | destino: string, clase: string | sí | sí | DiegoAlcaciega10 |
+| Pie | Footer | ninguna | no | no | DiegoAlcaciega10 |
+| Buscador | Buscar | onAgregar: function | no | no | Josema-53 |
+| Entrada | Campo | atributos de input | sí | sí | Josema-53 |
+| Título | Titulo | encabezado y sobre: string | sí | sí | Josema-53 |
+| Navegación | Miga | enlaces: array | no | sí | DiegoAlcaciega10 |
 
 ## 3. Datos y acción principal
 
@@ -49,8 +49,34 @@ Reparto propuesto. A corresponde a Ian Escobar, B y C a sus compañeros. La tabl
 | Identidad | DM Sans local, --ink #12353a, --paper #fcfdfb, --mint #e3f3e8, --lime #e5f374 y --margen clamp(24px, 4.445vw, 64px). |
 | Auto Layout | Flex para cabecera, controles y precio. Grid para portada y tarjetas. |
 | Módulos | Cada componente importa su archivo homónimo .module.css. Productos usa .productos y TarjetaBebida usa .tarjeta. |
-| Contraste | Se comprobará sobre el fondo del inicio. |
+| Contraste | 12,90:1 entre #12353a y #fcfdfb según luminancia relativa WCAG. |
 
 ## 5. Revisión con los 8 criterios
 
-Se completará con las diferencias respecto de la tienda base y los commits correspondientes.
+Base de comparación [c8632e7](https://github.com/IanEsco632/vivant/commit/c8632e7). Revisión técnica inicial. Cada integrante debe añadir su propia revisión y su commit.
+
+| # | Criterio | Componente | Antes | Después (commit) |
+|---|---|---|---|---|
+| 1 | Nombres | TarjetaBebida | MenuItem | TarjetaBebida · 7812b30 |
+| 2 | Props | TarjetaBebida | menuItem: bebida | bebida, onAgregar · 7812b30 |
+| 3 | Pureza | Inicio | filtrarBebidas({ categoria, inicio: true }) | El catálogo llega por la prop bebidas · 7812b30 |
+| 4 | Contenedores y listas | Seccion y Productos | Dos section independientes, Menu envolvía las tarjetas | Seccion usa title y children dos veces. Se conserva bebida.id en cada li · 7812b30 |
+| 5 | Semántica | Header | El aviso precedía a header | header incluye el aviso · 6d53b5c |
+| 6 | ARIA e imágenes | TarjetaBebida | Agregar al pedido, enlace de foto duplicado | Nombre con bebida, foto decorativa y único enlace de detalle · e796c0d |
+| 7 | Estado y efectos | App | useState(cargarCarrito), clave vivant-carrito-v1 | Se conserva la actualización por copia y el efecto [carrito]. Clave aislada vivant-taller-carrito-v1 · 5c62480 |
+| 8 | Archivos | Datos y estilos | src/bebidas.js, App.css | src/data/bebidas.js, comunes.css y módulos por componente · 7812b30 y 5c62480 |
+
+### Vistas auxiliares conservadas
+
+| Componente | Props | Responsable |
+|---|---|---|
+| Catalogo | categoriaInicial: string, onAgregar: function | Josema-53 |
+| Detalle | bebida: object, onAgregar: function | IanEsco632 |
+| Cantidad | valor: number, producto: string, onChange: function | DiegoAlcaciega10 |
+| Carrito | lineas: array, onCantidad y onEliminar: function | DiegoAlcaciega10 |
+| LineaCarrito | linea: object, onCantidad, onEliminar y refEliminar: function | DiegoAlcaciega10 |
+| Resumen | lineas: array, compra: boolean | DiegoAlcaciega10 |
+| Compra | lineas: array, onConfirmar: function | DiegoAlcaciega10 |
+| Confirmacion | pedido: object | DiegoAlcaciega10 |
+| Cuenta | ninguna | Josema-53 |
+| Ayuda | seccion: string | Josema-53 |
