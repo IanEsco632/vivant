@@ -12,16 +12,16 @@
 @media (max-width: 920px) {
   .buscar span { display: none; }
   .buscar svg { display: block; }
-  .buscar { display: grid; place-items: center; min-width: 28px; min-height: 40px; }
+  .buscar { display: grid; place-items: center; min-width: 44px; min-height: 44px; border-radius: 12px; }
 }
 @media (max-width: 700px) {
   .aviso { display: none; }
   .barra { min-height: 82px; gap: 16px; }
   .marca { margin-right: auto; font-size: 30px; }
-  .carrito { position: relative; padding: 0; background: transparent; }
+  .carrito { position: relative; justify-content: center; min-width: 44px; min-height: 44px; padding: 0; border-radius: 12px; background: transparent; }
   .carrito img { width: 24px; height: 24px; }
   .carrito span { display: none; }
-  .carrito[data-lleno]::after { content: attr(data-cantidad); position: absolute; inset: -8px -8px auto auto; padding-inline: 4px; border-radius: 16px; background: var(--lime); font-size: 10px; }
+  .carrito[data-lleno]::after { content: attr(data-cantidad); position: absolute; inset: 2px 2px auto auto; min-width: 18px; padding-inline: 4px; border-radius: 16px; background: var(--lime); color: var(--ink); font-size: 11px; line-height: 18px; text-align: center; }
 }
 
 .menu {
