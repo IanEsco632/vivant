@@ -1,10 +1,10 @@
 .tarjeta {
   box-sizing: border-box;
-  min-height: 433px;
+  position: relative;
   padding: 16px 14px 16px 16px;
-  border: 1px solid #dce5df;
+  border: 1px solid var(--line);
   border-radius: 24px;
-  background: #fff;
+  background: var(--white);
 }
 
 .foto {
@@ -12,7 +12,7 @@
   place-items: center;
   height: 238px;
   border-radius: 18px;
-  background: #f1f5f0;
+  background: var(--soft);
 }
 
 .foto img {
@@ -39,6 +39,9 @@
   text-transform: uppercase;
 }
 
+.tarjeta a::after { content: ""; position: absolute; inset: 0; border-radius: var(--radio); }
+.tarjeta button { position: relative; }
+.mensaje:not(:empty) { margin-top: 12px; font-size: .875rem; font-weight: 600; }
 .tarjeta a { color: inherit; text-decoration: none; }
 .tarjeta a[href]:hover { text-decoration: underline; }
 
@@ -67,14 +70,14 @@
 
 .tarjeta button {
   box-sizing: border-box;
-  width: 144px;
+  width: auto;
   max-width: 100%;
-  min-height: 52px;
-  padding: 8px 12px;
+  min-height: 44px;
+  padding: 8px 18px;
   border: 0;
   border-radius: 14px;
   background: var(--color-marca, #12353a);
-  color: #fff;
+  color: var(--white);
   font: inherit;
   font-size: 14px;
   font-weight: 700;

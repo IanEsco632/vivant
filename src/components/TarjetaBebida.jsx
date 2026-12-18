@@ -16,7 +16,7 @@ export default function TarjetaBebida({ bebida, onAgregar }) {
   return (
     <article className={estilos.tarjeta} aria-labelledby={titulo}>
       <div className={estilos.foto}>
-        <a href={detalle(bebida)} aria-label={nombre}><img src={foto(bebida)} alt="" /></a>
+        <img src={foto(bebida)} alt="" />
       </div>
       <p className={estilos.categoria}>{categorias[categoria]}</p>
       <h2 className={estilos.nombre} id={titulo}>
@@ -27,9 +27,9 @@ export default function TarjetaBebida({ bebida, onAgregar }) {
       </p>
       <div className={estilos.compra}>
         <span className={estilos.precio}>{moneda(precio)}</span>
-        <button type="button" onClick={handleAgregar}>Agregar al pedido</button>
+        <button type="button" aria-label={`Agregar al pedido: ${nombre}`} onClick={handleAgregar}>Agregar</button>
       </div>
-      <div aria-live="polite" aria-atomic="true">{confirmacion}</div>
+      <div className={estilos.mensaje} aria-live="polite" aria-atomic="true">{confirmacion}</div>
     </article>
   )
 }
