@@ -73,7 +73,7 @@ Lighthouse obtuvo 100/100 en el inicio (CLI, Chrome aislado, sin extensiones). [
 | Autor previsto | Revisor propuesto | PR, comentario, aprobación y fusión |
 |---|---|---|
 | IanEsco632 | Josema-53 | Pendiente |
-| Josema-53 | DiegoAlcaciega10 | Pendiente |
+| Josema-53 | DiegoAlcaciega10 | [PR #2](https://github.com/IanEsco632/vivant/pull/2) · Revisión pendiente |
 | DiegoAlcaciega10 | IanEsco632 | Pendiente |
 
 **Filas del carrito.** La altura fija de 100 px dejaba contenido fuera de las tarjetas en Figma. Con el alto automático se obtuvieron 176 px en escritorio y 134 px en móvil. La nueva revisión no detectó desbordes de las filas.
