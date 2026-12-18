@@ -19,7 +19,7 @@
 |---|---|---|
 | Ian Escobar · IanEsco632 | Productos y TarjetaBebida | taller/tarjeta-bebida |
 | Josema-53 | Filtros y Buscar | taller/filtros |
-| DiegoAlcaciega10 | Header y Carrito | taller/carrito |
+| DiegoAlcaciega10 | Header y Carrito | taller/header-carrito |
 
 ## 3. La app del emprendimiento
 
@@ -43,7 +43,7 @@ La siguiente tabla indica las revisiones asignadas. Los commits técnicos de la 
 |---|---|---|---|
 | IanEsco632 | R1, R3, R4 | Lista, nombre de la bebida y botón de agregar | Pendiente |
 | Josema-53 | R2, R5, R6 | Foco, selección y búsqueda sin resultados | Pendiente |
-| DiegoAlcaciega10 | R4, R7 | Cantidad, persistencia y eliminación | Pendiente |
+| DiegoAlcaciega10 | R4, R7 | Cantidad, vaciado con confirmación, persistencia y título dinámico | [b76ef06](https://github.com/IanEsco632/vivant/commit/b76ef06), [f6dbaa1](https://github.com/IanEsco632/vivant/commit/f6dbaa1), [58703c1](https://github.com/IanEsco632/vivant/commit/58703c1), [0788724](https://github.com/IanEsco632/vivant/commit/0788724), [a671111](https://github.com/IanEsco632/vivant/commit/a671111) |
 
 El carrito debe conservar el resto de bebidas al cambiar una cantidad. El actualizador parte del estado anterior y modifica exclusivamente su copia.
 
@@ -66,6 +66,7 @@ Lighthouse obtuvo 100/100 en el inicio (CLI, Chrome aislado, sin extensiones). [
 | Filtros | Foco blanco sobre fondo claro | Contorno oscuro de 3 px. Tab y Mayús+Tab recorren las opciones. Espacio selecciona Agua mineral. [86390c2](https://github.com/IanEsco632/vivant/commit/86390c2) |
 | Header | El aviso quedaba fuera de una región | El encabezado incluye el aviso. El enlace anuncia «Carrito, 1 unidad». [6d53b5c](https://github.com/IanEsco632/vivant/commit/6d53b5c) |
 | Carrito | axe detectó un salto de h1 a h3 | Cada bebida tiene h2. Cero infracciones al repetir en ambos tamaños. [1297024](https://github.com/IanEsco632/vivant/commit/1297024) |
+| Header y Carrito (DiegoAlcaciega10) | Carrito sin opción de vaciado; área táctil móvil de 24×24 px en carrito; clases globales en texto en Carrito.jsx; pestaña sin contador | Vaciar carrito enmarcado con confirmación accesible (Cancelar / Sí, vaciar carrito), foco al estado vacío y anuncio único en `role="status"` ([b76ef06](https://github.com/IanEsco632/vivant/commit/b76ef06), [a671111](https://github.com/IanEsco632/vivant/commit/a671111)); área táctil de 44×44 px en móvil ([f6dbaa1](https://github.com/IanEsco632/vivant/commit/f6dbaa1)); CSS Modules con `composes` ([58703c1](https://github.com/IanEsco632/vivant/commit/58703c1)); contador en `document.title` ([0788724](https://github.com/IanEsco632/vivant/commit/0788724)). Verificado con teclado (`Tab`, `Shift+Tab`, `Enter`, `Espacio`) y nombres accesibles en 390 y 1440 px. |
 
 ## 6. Pull requests y dificultades
 
@@ -84,6 +85,7 @@ Lighthouse obtuvo 100/100 en el inicio (CLI, Chrome aislado, sin extensiones). [
 | Herramienta | Usuario | Uso y cambios |
 |---|---|---|
 | Codex | Ian Escobar | Análisis de la consigna, adaptación de la tienda React existente, cambios en Figma, depuración, pruebas y redacción del borrador. |
+| Antigravity | DiegoAlcaciega10 | Análisis de la consigna frente al proyecto base, implementación guiada de vaciar carrito, mejoras de accesibilidad en Header y Carrito, y registro en mapa e informe. |
 
 **Antes de entregar** · Completar el número y nombres, documentar aportes propios y enlazar los PR revisados. Actualizar el commit final y adjuntar las capturas de React DevTools con App y su estado, y de accesibilidad después de las fusiones. Comprobar los permisos del docente.
 

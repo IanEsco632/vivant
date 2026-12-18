@@ -40,7 +40,7 @@ Responsables del taller por cuenta de GitHub. La tabla cubre el inicio y los con
 | Evento | onAgregar(id) llama a agregar en App y devuelve el mensaje. |
 | Condiciones | Lista vacía en búsqueda, carrito vacío y límite de 99 unidades. |
 | Filtro | Botones con aria-pressed. Inicio deriva la lista con filter durante el render. |
-| Efecto | useState(cargarCarrito) lee al iniciar y useEffect con [carrito] escribe en localStorage. La escritura es síncrona. El listener de hashchange sí se retira al desmontar. |
+| Efecto | useState(cargarCarrito) lee al iniciar, useEffect con [carrito] escribe en localStorage y useEffect con [cantidad, titulo] actualiza document.title con el contador. El listener de hashchange se retira al desmontar. |
 
 ## 4. Estilos de la marca
 
@@ -66,6 +66,14 @@ Base de comparación [c8632e7](https://github.com/IanEsco632/vivant/commit/c8632
 | 7 | Estado y efectos | App | useState(cargarCarrito), clave vivant-carrito-v1 | Se conserva la actualización por copia y el efecto [carrito]. Clave aislada vivant-taller-carrito-v1 · 5c62480 |
 | 8 | Archivos | Datos y estilos | src/bebidas.js, App.css | src/data/bebidas.js, comunes.css y módulos por componente · 7812b30 y 5c62480 |
 
+### Revisión individual · DiegoAlcaciega10 (`taller/header-carrito`)
+
+| # | Criterio | Componente | Antes | Después (commit) |
+|---|---|---|---|---|
+| 6 | ARIA y accesibilidad | Header y Carrito | En móvil el enlace de carrito tenía área táctil de 24×24 px y el botón de vaciar necesitaba mayor contraste visual | Área táctil mínima de 44×44 px en buscar y carrito móvil (`f6dbaa1`) y botón/confirmación enmarcados con borde `--ink` (`a671111`) |
+| 7 | Estado y efectos | App y Carrito | No existía vaciado del carrito desde el dueño del estado y `document.title` no mostraba el contador | `vaciarCarrito` en `App.jsx` reemplazando por `{}` vía `onVaciar` con confirmación accesible y foco al estado vacío (`b76ef06`), y `useEffect([cantidad, titulo])` en `document.title` (`0788724`) |
+| 8 | Archivos | Carrito | `Carrito.jsx` usaba clases globales en texto (`contenedor pagina`, `solo-desktop`, `panel`) | Migradas a `composes` dentro de `Carrito.module.css` (`58703c1`) |
+
 ### Vistas auxiliares conservadas
 
 | Componente | Props | Responsable |
@@ -73,7 +81,7 @@ Base de comparación [c8632e7](https://github.com/IanEsco632/vivant/commit/c8632
 | Catalogo | categoriaInicial: string, onAgregar: function | Josema-53 |
 | Detalle | bebida: object, onAgregar: function | IanEsco632 |
 | Cantidad | valor: number, producto: string, onChange: function | DiegoAlcaciega10 |
-| Carrito | lineas: array, onCantidad y onEliminar: function | DiegoAlcaciega10 |
+| Carrito | lineas: array, onCantidad, onEliminar y onVaciar: function | DiegoAlcaciega10 |
 | LineaCarrito | linea: object, onCantidad, onEliminar y refEliminar: function | DiegoAlcaciega10 |
 | Resumen | lineas: array, compra: boolean | DiegoAlcaciega10 |
 | Compra | lineas: array, onConfirmar: function | DiegoAlcaciega10 |
