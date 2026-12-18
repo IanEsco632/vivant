@@ -17,6 +17,7 @@ export default function TarjetaBebida({ bebida, onAgregar }) {
     <article className={estilos.tarjeta} aria-labelledby={titulo}>
       <div className={estilos.foto}>
         <img src={foto(bebida)} alt="" />
+        {base && <span className={estilos.pack}>× 6</span>}
       </div>
       <p className={estilos.categoria}>{categorias[categoria]}</p>
       <h2 className={estilos.nombre} id={titulo}>
