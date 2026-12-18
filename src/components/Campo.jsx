@@ -1,4 +1,8 @@
 import styles from './Campo.module.css'
-export default function Campo({ children, ...atributos }) {
-  return <label className={styles.campo}>{children}<input {...atributos} /></label>
+import { useId } from 'react'
+
+export default function Campo({ children, id, ...atributos }) {
+  const generado = useId()
+  const identificador = id ?? generado
+  return <label className={styles.campo} htmlFor={identificador}>{children}<input id={identificador} {...atributos} /></label>
 }

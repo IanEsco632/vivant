@@ -8,7 +8,12 @@
 .utilidades { gap: clamp(12px, 1.67vw, 24px); font-size: 14px; font-weight: 500; }
 .buscar { color: var(--muted); font-weight: 400; }
 .carrito { gap: 8px; padding: 12px 16px; border-radius: 14px; background: var(--soft); font-weight: 700; white-space: nowrap; }
-@media (max-width: 920px) { .buscar { display: none; } }
+.buscar svg { display: none; }
+@media (max-width: 920px) {
+  .buscar span { display: none; }
+  .buscar svg { display: block; }
+  .buscar { display: grid; place-items: center; min-width: 28px; min-height: 40px; }
+}
 @media (max-width: 700px) {
   .aviso { display: none; }
   .barra { min-height: 82px; gap: 16px; }

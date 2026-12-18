@@ -13,7 +13,7 @@ export default function Header({ cantidad }) {
           <a className={estilos.soloDesktop} href="#ayuda">Ayuda</a>
         </nav>
         <div className={estilos.utilidades}>
-          <a className={`${estilos.buscar} solo-desktop`} href="#buscar">Buscar bebidas</a>
+          <a className={estilos.buscar} href="#buscar" aria-label="Buscar bebidas"><span>Buscar bebidas</span><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg></a>
           <a className={estilos.soloDesktop} href="#cuenta">Mi cuenta</a>
           <a className={estilos.carrito} href="#carrito"
             aria-label={`Carrito, ${cantidad} ${cantidad === 1 ? 'unidad' : 'unidades'}`}
