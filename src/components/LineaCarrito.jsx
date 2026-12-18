@@ -12,7 +12,7 @@ export default function LineaCarrito({ linea, onCantidad, onEliminar, refElimina
     <article className={e.linea}>
       <div className={e.foto}><img src={foto(bebida)} alt="" /></div>
       <div className={e.datos}>
-        <h3><a href={detalle(bebida)}>{bebida.nombre}</a></h3>
+        <h2><a href={detalle(bebida)}>{bebida.nombre}</a></h2>
         <p className={e.descripcion}>{descripcion}</p>
         <div className={e.cantidad}>
           <span>Cantidad</span>

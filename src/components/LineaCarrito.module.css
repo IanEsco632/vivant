@@ -4,7 +4,7 @@
 .foto { display: grid; place-items: center; height: 126px; border-radius: 16px; background: var(--soft); }
 .linea img { width: 45px; height: 100px; object-fit: contain; }
 .datos, .acciones { display: grid; gap: 12px; }
-.linea h3 { font-size: 21px; }
+.linea h2 { font-size: 21px; }
 .descripcion { color: var(--muted); font-size: 14px; }
 .control { width: 146px; max-width: 100%; }
 .cantidad span { display: none; }
@@ -17,7 +17,7 @@
   .foto { grid-row: span 2; height: 100px; background: transparent; }
   .linea img { width: 50px; }
   .datos { grid-column: 2 / 4; gap: 8px; }
-  .linea h3 { font-size: 16px; }
+  .linea h2 { font-size: 16px; }
   .descripcion { font-size: 13px; }
   .cantidad { display: flex; align-items: center; flex-wrap: wrap; gap: 6px; }
   .cantidad span { display: inline; font-size: 13px; }
