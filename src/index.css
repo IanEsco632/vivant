@@ -1,0 +1,40 @@
+@font-face {
+  font-family: "DM Sans";
+  src: url("/fonts/dm-sans.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 100 1000;
+  font-display: swap;
+}
+
+:root {
+  --ink: #12353a;
+  --muted: #536a6d;
+  --paper: #fcfdfb;
+  --white: #fff;
+  --mint: #e3f3e8;
+  --lime: #e5f374;
+  --line: #dce5df;
+  --soft: #f1f5f0;
+  --orange: #f9e6d4;
+  --radio: 24px;
+  --margen: clamp(24px, 4.445vw, 64px);
+  --texto: var(--ink);
+  --texto-secundario: var(--muted);
+  --color-marca: var(--ink);
+  color: var(--ink);
+  background: var(--paper);
+  font-family: "DM Sans", system-ui, sans-serif;
+  font-optical-sizing: none;
+  font-variation-settings: "opsz" 14;
+  line-height: 1.35;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; }
+h1, h2, h3, p, figure { margin: 0; }
+a { color: inherit; }
+a:hover { text-decoration-thickness: 2px; }
+button, input, select { color: inherit; font: inherit; }
+button, select, summary { cursor: pointer; }
+:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+hr { width: 100%; margin: 0; border: 0; border-bottom: 1px solid var(--line); }

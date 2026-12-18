@@ -1,0 +1,34 @@
+.cabecera a { text-decoration: none; }
+.cabecera a:hover { text-decoration: underline; }
+.cabecera { background: var(--white); }
+.aviso { display: grid; place-items: center; height: 34px; background: var(--lime); font-size: 13px; font-weight: 500; text-align: center; }
+.cabecera header { display: flex; justify-content: space-between; align-items: center; gap: 24px; min-height: 98px; max-width: 1440px; margin: auto; padding-inline: var(--margen); }
+.marca { font-size: 38px; font-weight: 800; }
+.utilidades, .carrito { display: flex; align-items: center; }
+.utilidades { gap: clamp(12px, 1.67vw, 24px); font-size: 14px; font-weight: 500; }
+.buscar { color: var(--muted); font-weight: 400; }
+.carrito { gap: 8px; padding: 12px 16px; border-radius: 14px; background: var(--soft); font-weight: 700; white-space: nowrap; }
+@media (max-width: 920px) { .buscar { display: none; } }
+@media (max-width: 700px) {
+  .aviso { display: none; }
+  .cabecera header { min-height: 82px; gap: 16px; }
+  .marca { margin-right: auto; font-size: 30px; }
+  .carrito { position: relative; padding: 0; background: transparent; }
+  .carrito img { width: 24px; height: 24px; }
+  .carrito span { display: none; }
+  .carrito[data-lleno]::after { content: attr(data-cantidad); position: absolute; inset: -8px -8px auto auto; padding-inline: 4px; border-radius: 16px; background: var(--lime); font-size: 10px; }
+}
+
+.menu {
+  display: flex;
+  align-items: center;
+  gap: clamp(16px, 2.23vw, 32px);
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.menu a:first-child { font-weight: 700; }
+
+@media (max-width: 700px) {
+  .menu { font-size: 13px; }
+}

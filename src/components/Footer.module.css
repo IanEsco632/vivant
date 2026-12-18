@@ -1,0 +1,21 @@
+.pie a { text-decoration: none; }
+.pie a:hover { text-decoration: underline; }
+.pie { background: var(--ink); color: var(--white); }
+.pie footer { display: grid; gap: 24px; max-width: 1440px; margin: auto; padding: 32px var(--margen); }
+.principal, .pie nav { display: flex; align-items: center; }
+.principal { justify-content: space-between; gap: 24px; }
+.marca { font-size: 32px; font-weight: 800; }
+.pie nav { gap: 16px; font-size: 14px; font-weight: 500; }
+.pie small { font-size: 12px; }
+.privacidad { display: none; }
+@media (max-width: 700px) {
+  .pie footer { padding-block: 24px; gap: 16px; }
+  .principal { flex-direction: column; align-items: start; gap: 16px; font-size: 14px; }
+  .marca { font-size: 28px; }
+  .pie nav { gap: 8px; font-size: 13px; }
+  .pie nav a:first-child { display: none; }
+  .pie nav a:nth-child(3) { order: -1; }
+  .pie nav a:not(:nth-child(3))::before { content: "·"; padding-right: 8px; }
+  .privacidad { display: inline; }
+  .pie small { font-size: 11px; }
+}

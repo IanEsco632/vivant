@@ -1,0 +1,4 @@
+.vista-ayuda details { max-width: 768px; }
+.vista-ayuda details summary { font-size: 19px; font-weight: 700; }
+.vista-ayuda details p { margin-top: 16px; }
+.vista-ayuda > :global(.boton) { justify-self: start; }

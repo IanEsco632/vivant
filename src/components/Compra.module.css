@@ -1,0 +1,31 @@
+.pasos-compra { display: flex; gap: 32px; font-size: 14px; font-weight: 500; }
+.pasos-compra :is(a, span) { color: var(--muted); }
+.pasos-compra a { text-decoration: none; }
+.pasos-compra a:hover { text-decoration: underline; }
+.pagina-compra:global(.compra-columnas) { grid-template-columns: minmax(0, 768px) minmax(288px, 406px); }
+.form-compra, .compra-resumen { display: grid; gap: 24px; }
+.form-compra :global(.panel), .forma-pago [role="group"] { gap: 24px; }
+.form-compra h2 { font-size: 24px; }
+.par-campos { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+
+.forma-pago { margin: 0; min-inline-size: 0; }
+.forma-pago [role="group"] { display: grid; }
+.forma-pago :global(.acciones) label { position: relative; width: min(100%, 250px); cursor: pointer; }
+.forma-pago input { position: absolute; width: 1px; height: 1px; opacity: 0; }
+.forma-pago :global(.boton) { width: 100%; cursor: pointer; }
+.forma-pago input:not(:checked) + :global(.boton) { border-color: var(--line); background: var(--white); color: var(--ink); font-size: 16px; }
+.forma-pago input:focus-visible + :global(.boton) { outline: 2px solid var(--ink); outline-offset: 3px; }
+.compra-resumen :global(.menta) h2 { font-size: 19px; }
+.compra-resumen :global(.menta) p { font-size: 14px; }
+
+@media (max-width: 900px) { .pagina-compra:global(.compra-columnas) { grid-template-columns: minmax(0, 1fr); } }
+
+@media (max-width: 700px) {
+  .form-compra > :global(.panel) { padding: 0; border: 0; background: transparent; }
+  .par-campos { grid-template-columns: minmax(0, 1fr); gap: 24px; }
+  .form-compra h2 { font-size: 22px; }
+  .forma-pago :global(.acciones) { flex-wrap: nowrap; }
+  .forma-pago :global(.acciones) label { width: 50%; }
+  .forma-pago :global(.boton) { padding-inline: 8px; }
+  .condiciones { font-size: 12px; }
+}

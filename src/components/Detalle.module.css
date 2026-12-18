@@ -1,0 +1,32 @@
+.detalle-columnas { display: grid; grid-template-columns: minmax(0, 620fr) minmax(0, 580fr); gap: clamp(24px, 3.33vw, 48px); align-items: start; }
+.detalle-foto { display: grid; place-items: center; min-height: 660px; border-radius: 32px; background: var(--mint); }
+.detalle-foto img { width: min(70%, 210px); height: 570px; object-fit: contain; }
+.detalle-info { display: grid; max-width: 580px; gap: 24px; }
+.detalle-info h1 { font-size: clamp(38px, 3.75vw, 54px); }
+.detalle-info :global(.bajada) { font-size: 18px; }
+
+.detalle-presentaciones { display: grid; gap: 24px; }
+.detalle-opcion:first-child { width: 220px; }
+.detalle-opcion:nth-child(2) { width: 246px; }
+.detalle-precio { font-size: 42px; }
+.detalle-compra { display: grid; grid-template-columns: minmax(110px, 150px) minmax(0, 360px); gap: 16px; }
+.detalle-descripcion { display: grid; gap: 24px; }
+.detalle-descripcion h2 { font-size: 18px; }
+.detalle-descripcion p { color: var(--muted); }
+.detalle-consejos { display: grid; grid-template-columns: repeat(3, minmax(0, 420px)); gap: 24px; }
+
+.detalle-consejos h2 { font-size: 19px; }
+.detalle-consejos p { font-size: 15px; }
+
+@media (max-width: 700px) {
+  .detalle-columnas, .detalle-consejos { grid-template-columns: minmax(0, 1fr); }
+  .detalle-foto { min-height: 380px; border-radius: var(--radio); }
+  .detalle-foto img { width: min(48%, 138px); height: 340px; }
+  .detalle-opcion:first-child, .detalle-opcion:nth-child(2) { width: auto; }
+  .detalle-compra { grid-template-columns: 110px minmax(0, 1fr); gap: 12px; }
+  .detalle-compra :global(.boton) { padding-inline: 8px; }
+}
+
+@media (max-width: 350px) {
+  .detalle-compra { grid-template-columns: 1fr; }
+}

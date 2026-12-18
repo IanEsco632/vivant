@@ -1,0 +1,9 @@
+.filtros { display: flex; flex-wrap: wrap; gap: 16px; }
+.filtros button { min-height: 44px; padding: 0 24px; border: 0; border-radius: 30px; background: var(--soft); font-size: 15px; font-weight: 500; }
+.filtros button[aria-pressed="true"] { background: var(--ink); color: white; }
+@media (max-width: 700px) {
+  .filtros { gap: 8px; }
+  .filtros[data-inicio="true"] { display: grid; grid-template-columns: max-content max-content; justify-items: start; }
+  .filtros[data-inicio="true"][data-activo="todas"] button:first-child { display: none; }
+  .filtros button { padding-inline: clamp(12px, 6vw, 24px); }
+}

@@ -1,0 +1,14 @@
+.resumen { display: grid; gap: 24px; padding: 24px; border: 1px solid var(--line); border-radius: var(--radio); background: var(--white); }
+.resumen h2 { font-size: 23px; }
+.fila { display: flex; justify-content: space-between; gap: 8px; }
+.fila span, .resumen small, .resumen > p { color: var(--muted); }
+.resumen hr { width: 100%; margin: 0; border: 0; border-bottom: 1px solid var(--line); }
+.total strong:last-child { font-size: 24px; }
+.total { align-items: center; }
+.resumen small { font-size: 12px; }
+.resumen > p { font-size: 13px; }
+@media (max-width: 700px) { .resumen h2 { font-size: 22px; } }
+.resumen-productos { display: grid; gap: 24px; font-weight: 500; }
+@media (max-width: 700px) {
+  .resumen-productos { font-size: 14px; }
+}

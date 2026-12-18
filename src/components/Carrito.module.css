@@ -1,0 +1,11 @@
+.pagina-carrito { padding-block-end: 64px; }
+.carrito-lista, .lineas { display: grid; gap: 24px; }
+.carrito-continuar { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+.pagina-carrito .seguir-movil { display: none; }
+.vacio { justify-items: start; }
+
+@media (max-width: 700px) {
+  .pagina-carrito { padding-block-end: 32px; }
+  .pagina-carrito :global(.miga) { display: none; }
+  .pagina-carrito .seguir-movil { display: inline-flex; }
+}

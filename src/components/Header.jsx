@@ -1,0 +1,28 @@
+import estilos from './Header.module.css'
+
+export default function Header({ cantidad }) {
+  return (
+    <div className={estilos.cabecera}>
+      <div className={estilos.aviso}>Tu próxima pausa empieza con algo fresco.</div>
+      <header>
+        <a href="#inicio" className={estilos.marca} aria-label="Vivant, inicio">vivant</a>
+        <nav className={estilos.menu} aria-label="Principal">
+          <a className="solo-desktop" href="#inicio">Inicio</a>
+          <a href="#productos">Productos</a>
+          <a className="solo-desktop" href="#productos/pack">Packs</a>
+          <a className="solo-desktop" href="#ayuda">Ayuda</a>
+        </nav>
+        <div className={estilos.utilidades}>
+          <a className={`${estilos.buscar} solo-desktop`} href="#buscar">Buscar bebidas</a>
+          <a className="solo-desktop" href="#cuenta">Mi cuenta</a>
+          <a className={estilos.carrito} href="#carrito"
+            aria-label={`Carrito, ${cantidad} ${cantidad === 1 ? 'unidad' : 'unidades'}`}
+            data-cantidad={cantidad} data-lleno={cantidad > 0 ? '' : undefined}>
+            <img width="22" height="22" src="/images/carrito.svg" alt="" />
+            <span>Carrito · {cantidad}</span>
+          </a>
+        </div>
+      </header>
+    </div>
+  )
+}

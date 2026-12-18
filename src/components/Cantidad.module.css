@@ -1,0 +1,3 @@
+.cantidad { display: flex; justify-content: space-between; align-items: center; min-height: var(--cantidad-alto, 52px); border: 1px solid var(--line); border-radius: 14px; background: var(--white); font-weight: 700; }
+.cantidad button { align-self: stretch; min-width: var(--cantidad-boton, 44px); border: 0; background: transparent; border-radius: 12px; }
+.cantidad button:disabled { opacity: .45; cursor: default; }
