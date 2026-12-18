@@ -85,6 +85,7 @@ Lighthouse obtuvo 100/100 en el inicio (CLI, Chrome aislado, sin extensiones). [
 | Herramienta | Usuario | Uso y cambios |
 |---|---|---|
 | Codex | Ian Escobar | Análisis de la consigna, adaptación de la tienda React existente, cambios en Figma, depuración, pruebas y redacción del borrador. |
+| Claude Code | Josema-53 | Revisión y corrección del código de Buscar y Filtros, manejo de los PR y del versionamiento en Git y GitHub. |
 
 **Antes de entregar** · Completar el número y nombres, documentar aportes propios y enlazar los PR revisados. Actualizar el commit final y adjuntar las capturas de React DevTools con App y su estado, y de accesibilidad después de las fusiones. Comprobar los permisos del docente.
 
