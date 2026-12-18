@@ -66,6 +66,14 @@ Base de comparación [c8632e7](https://github.com/IanEsco632/vivant/commit/c8632
 | 7 | Estado y efectos | App | useState(cargarCarrito), clave vivant-carrito-v1 | Se conserva la actualización por copia y el efecto [carrito]. Clave aislada vivant-taller-carrito-v1 · 5c62480 |
 | 8 | Archivos | Datos y estilos | src/bebidas.js, App.css | src/data/bebidas.js, comunes.css y módulos por componente · 7812b30 y 5c62480 |
 
+### Revisión individual · Josema-53 (`taller/filtros`)
+
+| # | Criterio | Componente | Antes | Después (commit) |
+|---|---|---|---|---|
+| 3 | Pureza | Buscar | `filtrarBebidas({ buscar })` se llamaba dentro del JSX de Productos | La lista se deriva una vez durante el render y de ella sale el contador `lista.length` · `bce5ecc` |
+| 6 | ARIA y accesibilidad | Buscar | Sin forma rápida de borrar la consulta ni anuncio del número de resultados | Botón «Limpiar búsqueda» que devuelve el foco al campo con `useRef` y contador con `aria-live="polite"` y `aria-describedby` · `bce5ecc` |
+| 6 | ARIA y accesibilidad | Filtros | Revisión de la base | Tab recorre las cinco categorías con contorno visible y Espacio en Agua mineral deja un solo `aria-pressed="true"` y dos tarjetas. Sin cambios necesarios |
+
 ### Vistas auxiliares conservadas
 
 | Componente | Props | Responsable |
