@@ -54,12 +54,15 @@ export default function App() {
   }, [])
 
   useEffect(() => {
+    document.title = cantidad > 0 ? `Vivant | ${titulo} (${cantidad})` : `Vivant | ${titulo}`
+  }, [cantidad, titulo])
+
+  useEffect(() => {
     if (destino) {
       window.location.replace(destino)
       return
     }
 
-    document.title = 'Vivant | ' + titulo
     if (pagina === 'inicio' && seccion === 'explorar') {
       const vitrina = document.getElementById('vitrina')
       vitrina?.focus({ preventScroll: true })
@@ -69,7 +72,7 @@ export default function App() {
       foco?.focus({ preventScroll: true })
       window.scrollTo({ top: 0 })
     }
-  }, [destino, hash, pagina, seccion, titulo])
+  }, [destino, hash, pagina, seccion])
 
   useEffect(() => guardarCarrito(carrito), [carrito])
 
