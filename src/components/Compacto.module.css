@@ -1,0 +1,3 @@
+
+.soloDesktop { composes: solo-desktop from global; }
+.soloMovil { composes: solo-movil from global; }

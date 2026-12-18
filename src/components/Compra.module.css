@@ -29,3 +29,11 @@
   .forma-pago :global(.boton) { padding-inline: 8px; }
   .condiciones { font-size: 12px; }
 }
+
+.contenedorPagina { composes: contenedor pagina from global; }
+.panel { composes: panel from global; }
+.ayudaNotaSoloDesktop { composes: ayuda-nota solo-desktop from global; }
+.acciones { composes: acciones from global; }
+.boton { composes: boton from global; }
+.pequenoSoloDesktop { composes: pequeno solo-desktop from global; }
+.panelMentaSoloDesktop { composes: panel menta solo-desktop from global; }

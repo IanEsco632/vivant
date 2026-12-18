@@ -1,0 +1,6 @@
+.campo { display: grid; gap: 8px; font-size: 13px; font-weight: 500; }
+.campo input {
+  min-height: 56px; width: 100%; padding: 12px 16px; border: 1px solid var(--muted);
+  border-radius: 4px; background: var(--white); font-size: 16px; font-weight: 400;
+}
+.campo input::placeholder { color: var(--muted); opacity: 1; }

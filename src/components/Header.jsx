@@ -7,14 +7,14 @@ export default function Header({ cantidad }) {
       <div className={estilos.barra}>
         <a href="#inicio" className={estilos.marca} aria-label="Vivant, inicio">vivant</a>
         <nav className={estilos.menu} aria-label="Principal">
-          <a className="solo-desktop" href="#inicio">Inicio</a>
+          <a className={estilos.soloDesktop} href="#inicio">Inicio</a>
           <a href="#productos">Productos</a>
-          <a className="solo-desktop" href="#productos/pack">Packs</a>
-          <a className="solo-desktop" href="#ayuda">Ayuda</a>
+          <a className={estilos.soloDesktop} href="#productos/pack">Packs</a>
+          <a className={estilos.soloDesktop} href="#ayuda">Ayuda</a>
         </nav>
         <div className={estilos.utilidades}>
           <a className={`${estilos.buscar} solo-desktop`} href="#buscar">Buscar bebidas</a>
-          <a className="solo-desktop" href="#cuenta">Mi cuenta</a>
+          <a className={estilos.soloDesktop} href="#cuenta">Mi cuenta</a>
           <a className={estilos.carrito} href="#carrito"
             aria-label={`Carrito, ${cantidad} ${cantidad === 1 ? 'unidad' : 'unidades'}`}
             data-cantidad={cantidad} data-lleno={cantidad > 0 ? '' : undefined}>

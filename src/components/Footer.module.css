@@ -19,3 +19,6 @@
   .privacidad { display: inline; }
   .pie small { font-size: 11px; }
 }
+
+.soloDesktop { composes: solo-desktop from global; }
+.soloMovil { composes: solo-movil from global; }

@@ -1,11 +1,11 @@
 import { useId } from 'react'
 import estilos from './Seccion.module.css'
 
-export default function Seccion({ title, descripcion, accion, promocion = false, children }) {
+export default function Seccion({ id, title, descripcion, accion, promocion = false, children }) {
   const titulo = useId()
 
   return (
-    <section className={promocion ? estilos.promocion : estilos.vitrina} aria-labelledby={titulo}>
+    <section id={id} tabIndex={id ? -1 : undefined} className={promocion ? estilos.promocion : estilos.vitrina} aria-labelledby={titulo}>
       <div className={estilos.encabezado}>
         <div>
           {promocion && children}

@@ -1,3 +1,4 @@
+import styles from './Compacto.module.css'
 export default function Compacto({ escritorio, children }) {
-  return <><span className="solo-desktop">{escritorio}</span><span className="solo-movil">{children}</span></>
+  return <><span className={styles.soloDesktop}>{escritorio}</span><span className={styles.soloMovil}>{children}</span></>
 }

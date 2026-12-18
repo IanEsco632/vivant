@@ -11,21 +11,21 @@ export default function Detalle({ bebida, onAgregar }) {
   const pack = bebidas.find((opcion) => opcion.base === base.id)
 
   return (
-    <div className="contenedor pagina">
+    <div className={e.contenedorPagina}>
       <Miga enlaces={ [['Productos', '#productos'], [base.nombre]] } />
       <div className={e['detalle-columnas']}>
         <div className={e['detalle-foto']}><img src={foto(base)} alt={base.nombre} /></div>
         <div className={e['detalle-info']}>
-          <p className="sobre">{categorias[base.categoria]}</p>
+          <p className={e.sobre}>{categorias[base.categoria]}</p>
           <h1>{base.id === 'natural' ? <>Natural<br />Spring Water</> : base.nombre}</h1>
-          <p className="bajada">{base.id === 'natural'
-            ? <>Frescura para acompañar tus planes, tus pausas<br className="solo-desktop" /> y cada momento de tu día.</>
+          <p className={e.bajada}>{base.id === 'natural'
+            ? <>Frescura para acompañar tus planes, tus pausas<br className={e.soloDesktop} /> y cada momento de tu día.</>
             : base.texto}</p>
-          <div className="acciones"><span className="chip">{base.ml} ml</span><span className="chip">{base.tipo}</span></div>
+          <div className={e.acciones}><span className={e.chip}>{base.ml} ml</span><span className={e.chip}>{base.tipo}</span></div>
           <hr />
           <div className={e['detalle-presentaciones']}>
             <strong>Elige tu presentación</strong>
-            <div className="acciones">
+            <div className={e.acciones}>
               {[base, pack].filter(Boolean).map((opcion) => (
                 <button key={opcion.id} type="button"
                   className={`boton ${e['detalle-opcion']} ${opcion.id !== seleccion.id ? 'segundo' : ''}`}
@@ -36,12 +36,12 @@ export default function Detalle({ bebida, onAgregar }) {
             </div>
           </div>
           <strong className={e['detalle-precio']}>{moneda(seleccion.precio)}</strong>
-          <p className="muted pequeno">{detalleFormato(seleccion)}</p>
+          <p className={e.mutedPequeno}>{detalleFormato(seleccion)}</p>
           <div className={e['detalle-compra']}>
             <Cantidad valor={cantidad} onChange={setCantidad} />
-            <button type="button" className="boton" onClick={() => onAgregar(seleccion.id, cantidad)}>Agregar al carrito</button>
+            <button type="button" className={e.boton} onClick={() => onAgregar(seleccion.id, cantidad)}>Agregar al carrito</button>
           </div>
-          <p className="muted ayuda-nota">Consulta disponibilidad y entrega al ingresar tu dirección.</p>
+          <p className={e.mutedAyudaNota}>Consulta disponibilidad y entrega al ingresar tu dirección.</p>
           <hr />
           <div className={e['detalle-descripcion']}>
             <h2>Información del producto</h2>
@@ -50,9 +50,9 @@ export default function Detalle({ bebida, onAgregar }) {
         </div>
       </div>
       <div className={e['detalle-consejos']}>
-        <div className="panel suave"><h2>Para llevar contigo</h2><p>Un formato práctico para tus planes.</p></div>
-        <div className="panel suave"><h2>También para compartir</h2><p>Elige un pack para tu hogar u oficina.</p></div>
-        <div className="panel suave"><h2><a href="#ayuda">¿Necesitas ayuda?</a></h2><p>Te acompañamos durante tu compra.</p></div>
+        <div className={e.panelSuave}><h2>Para llevar contigo</h2><p>Un formato práctico para tus planes.</p></div>
+        <div className={e.panelSuave}><h2>También para compartir</h2><p>Elige un pack para tu hogar u oficina.</p></div>
+        <div className={e.panelSuave}><h2><a href="#ayuda">¿Necesitas ayuda?</a></h2><p>Te acompañamos durante tu compra.</p></div>
       </div>
     </div>
   )

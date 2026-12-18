@@ -22,10 +22,10 @@ export default function Resumen({ lineas, compra = false }) {
       <div className={`${e.fila} ${e.total}`}><strong>Total</strong><strong>{moneda(subtotal + entrega)}</strong></div>
       <small>{compra ? 'Precios de demostración en USD.' : 'Importes de demostración en USD.'}</small>
       {compra
-        ? <button className="boton a-lo-ancho" type="submit" form="datos-entrega">Confirmar pedido</button>
+        ? <button className={e.botonALoAncho} type="submit" form="datos-entrega">Confirmar pedido</button>
         : <Enlace destino="#compra" clase="a-lo-ancho"><Compacto escritorio="Continuar con la compra">Continuar compra</Compacto></Enlace>}
       {compra
-        ? <p className="solo-desktop">Revisa tus datos antes de confirmar.</p>
+        ? <p className={e.soloDesktop}>Revisa tus datos antes de confirmar.</p>
         : <p><Compacto escritorio={<>El costo final de entrega se confirma<br />con tu dirección.</>}>Compra sin crear una cuenta.</Compacto></p>}
     </section>
   )

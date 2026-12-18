@@ -1,0 +1,3 @@
+
+.salto { composes: salto from global; }
+.soloLectores { composes: solo-lectores from global; }

@@ -41,6 +41,7 @@
 
 .tarjeta a::after { content: ""; position: absolute; inset: 0; border-radius: var(--radio); }
 .tarjeta button { position: relative; }
+.tarjeta a:focus-visible::after { outline: 3px solid var(--ink); }
 .mensaje:not(:empty) { margin-top: 12px; font-size: .875rem; font-weight: 600; }
 .tarjeta a { color: inherit; text-decoration: none; }
 .tarjeta a[href]:hover { text-decoration: underline; }

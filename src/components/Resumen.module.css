@@ -12,3 +12,6 @@
 @media (max-width: 700px) {
   .resumen-productos { font-size: 14px; }
 }
+
+.botonALoAncho { composes: boton a-lo-ancho from global; }
+.soloDesktop { composes: solo-desktop from global; }

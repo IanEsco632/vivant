@@ -12,8 +12,8 @@ export default function Footer() {
             <a className={estilos.privacidad} href="#ayuda/privacidad">Privacidad</a>
           </nav>
         </div>
-        <small className="solo-desktop">Proyecto de tienda · Precios, packs, disponibilidad y condiciones de entrega de demostración.</small>
-        <small className="solo-movil">Proyecto de tienda. Precios y entregas<br />de demostración.</small>
+        <small className={estilos.soloDesktop}>Proyecto de tienda · Precios, packs, disponibilidad y condiciones de entrega de demostración.</small>
+        <small className={estilos.soloMovil}>Proyecto de tienda. Precios y entregas<br />de demostración.</small>
       </footer>
     </div>
   )

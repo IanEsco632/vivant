@@ -1,5 +1,6 @@
+import styles from './App.module.css'
 import { useEffect, useRef, useState } from 'react'
-import './App.css'
+import './comunes.css'
 import Header from './components/Header.jsx'
 import Footer from './components/Footer.jsx'
 import Inicio from './components/Inicio.jsx'
@@ -145,7 +146,7 @@ export default function App() {
 
   return (
     <>
-      <a className="salto" href="#contenido" onClick={(evento) => {
+      <a className={styles.salto} href="#contenido" onClick={(evento) => {
         evento.preventDefault()
         principal.current.focus()
         principal.current.scrollIntoView()
@@ -153,7 +154,7 @@ export default function App() {
       <Header cantidad={cantidad} />
       <main id="contenido" ref={principal} tabIndex={-1}>{mostrarPagina()}</main>
       <Footer />
-      <p className="solo-lectores" role="status">{estado}</p>
+      <p className={styles.soloLectores} role="status">{estado}</p>
     </>
   )
 }

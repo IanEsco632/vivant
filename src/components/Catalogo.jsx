@@ -24,7 +24,7 @@ export default function Catalogo({ categoriaInicial, onAgregar }) {
   }
 
   return (
-    <div className="contenedor pagina">
+    <div className={e.contenedorPagina}>
       <Miga enlaces={ [['Productos']] } />
       <Titulo sobre="NUESTRO CATÁLOGO" encabezado="Tu favorita está aquí.">Encuentra la bebida que acompaña tu ritmo.</Titulo>
       <Filtros opciones={categorias} activo={categoria} onChange={setCategoria} />

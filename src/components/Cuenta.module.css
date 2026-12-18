@@ -1,0 +1,2 @@
+
+.contenedorPagina { composes: contenedor pagina from global; }

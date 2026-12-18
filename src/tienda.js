@@ -1,7 +1,7 @@
 import { buscarBebida, entregar } from './data/bebidas.js'
 
-const claveCarrito = 'vivant-carrito-v1'
-const clavePedido = 'vivant-pedido-v1'
+const claveCarrito = 'vivant-taller-carrito-v1'
+const clavePedido = 'vivant-taller-pedido-v1'
 
 function leer(almacen, clave) {
   try {

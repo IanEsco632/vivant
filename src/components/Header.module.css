@@ -32,3 +32,5 @@
 @media (max-width: 700px) {
   .menu { font-size: 13px; }
 }
+
+.soloDesktop { composes: solo-desktop from global; }

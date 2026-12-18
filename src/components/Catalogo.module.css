@@ -31,3 +31,5 @@
   .catalogo-filtros summary { font-size: 18px; }
   .catalogo-filtros form, .catalogo-filtros fieldset { gap: 12px; }
 }
+
+.contenedorPagina { composes: contenedor pagina from global; }

@@ -2,3 +2,5 @@
 .vista-ayuda details summary { font-size: 19px; font-weight: 700; }
 .vista-ayuda details p { margin-top: 16px; }
 .vista-ayuda > :global(.boton) { justify-self: start; }
+
+.panel { composes: panel from global; }

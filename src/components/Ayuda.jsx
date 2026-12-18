@@ -15,7 +15,7 @@ export default function Ayuda({ seccion }) {
       <Miga enlaces={ [['Ayuda']] } />
       <Titulo encabezado="Ayuda con tu compra">Consulta cómo funcionan los pedidos, la entrega y el pago.</Titulo>
       {temas.map(([id, texto, contenido]) => (
-        <details key={id} className="panel" open={id === seccion}><summary>{texto}</summary><p>{contenido}</p></details>
+        <details key={id} className={e.panel} open={id === seccion}><summary>{texto}</summary><p>{contenido}</p></details>
       ))}
       <Enlace destino="#productos" clase="ancho-210">Explorar bebidas</Enlace>
     </div>

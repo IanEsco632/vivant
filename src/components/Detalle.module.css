@@ -30,3 +30,14 @@
 @media (max-width: 350px) {
   .detalle-compra { grid-template-columns: 1fr; }
 }
+
+.contenedorPagina { composes: contenedor pagina from global; }
+.sobre { composes: sobre from global; }
+.bajada { composes: bajada from global; }
+.soloDesktop { composes: solo-desktop from global; }
+.acciones { composes: acciones from global; }
+.chip { composes: chip from global; }
+.mutedPequeno { composes: muted pequeno from global; }
+.boton { composes: boton from global; }
+.mutedAyudaNota { composes: muted ayuda-nota from global; }
+.panelSuave { composes: panel suave from global; }

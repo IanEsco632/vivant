@@ -22,3 +22,10 @@
   .confirmacion-detalle .dinero span { color: var(--ink); }
   .confirmacion :global(.ayuda-nota) { font-size: 11px; }
 }
+
+.bajada { composes: bajada from global; }
+.chip { composes: chip from global; }
+.soloDesktop { composes: solo-desktop from global; }
+.pequenoSoloDesktop { composes: pequeno solo-desktop from global; }
+.accionesSoloDesktop { composes: acciones solo-desktop from global; }
+.ayudaNota { composes: ayuda-nota from global; }

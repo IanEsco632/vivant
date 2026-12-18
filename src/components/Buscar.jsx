@@ -9,7 +9,7 @@ import e from './Buscar.module.css'
 export default function Buscar({ onAgregar }) {
   const [buscar, setBuscar] = useState('')
   return (
-    <div className="contenedor pagina">
+    <div className={e.contenedorPagina}>
       <Miga enlaces={ [['Buscar bebidas']] } />
       <Titulo encabezado="Buscar bebidas">Encuentra tu favorita por nombre o categoría.</Titulo>
       <div className={e['buscar-campo']}>

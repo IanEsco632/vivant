@@ -1,0 +1,4 @@
+
+.titulo { composes: titulo from global; }
+.sobre { composes: sobre from global; }
+.bajada { composes: bajada from global; }

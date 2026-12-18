@@ -9,3 +9,7 @@
   .pagina-carrito :global(.miga) { display: none; }
   .pagina-carrito .seguir-movil { display: inline-flex; }
 }
+
+.compraColumnas { composes: compra-columnas from global; }
+.mutedPequeno { composes: muted pequeno from global; }
+.panelMentaSoloDesktop { composes: panel menta solo-desktop from global; }

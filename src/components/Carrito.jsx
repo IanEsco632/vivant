@@ -26,7 +26,7 @@ export default function Carrito({ lineas, onCantidad, onEliminar }) {
         <Compacto escritorio="Revisa tus productos antes de continuar.">Revisa tus productos.</Compacto>
       </Titulo>
       {lineas.length ? (
-        <div className="compra-columnas">
+        <div className={e.compraColumnas}>
           <div className={e['carrito-lista']}>
             <div className={e.lineas}>
               {lineas.map((linea) => (
@@ -39,9 +39,9 @@ export default function Carrito({ lineas, onCantidad, onEliminar }) {
             </div>
             <div className={`${e['carrito-continuar']} solo-desktop`}>
               <Enlace destino="#productos" clase="segundo ancho-230">Seguir comprando</Enlace>
-              <span className="muted pequeno">{lineas.length} {lineas.length === 1 ? 'producto' : 'productos'} en tu carrito</span>
+              <span className={e.mutedPequeno}>{lineas.length} {lineas.length === 1 ? 'producto' : 'productos'} en tu carrito</span>
             </div>
-            <div className="panel menta solo-desktop">
+            <div className={e.panelMentaSoloDesktop}>
               <h2>Una compra a tu medida.</h2>
               <p>Puedes comprar como invitado.<br />Solo necesitamos tus datos para coordinar la entrega.</p>
             </div>
