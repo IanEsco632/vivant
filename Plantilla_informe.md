@@ -37,11 +37,11 @@ El inicio adapta el diseño de escritorio y móvil. Las seis opciones se muestra
 
 ## 4. Aporte por integrante
 
-La siguiente tabla indica las revisiones asignadas. Los commits técnicos de la base se realizaron desde la cuenta de Ian con asistencia de Codex. Los commits individuales del taller están pendientes.
+La siguiente tabla indica las revisiones asignadas. Los commits técnicos de la base se realizaron desde la cuenta de Ian con asistencia de Codex. El aporte de Ian está en revisión. Faltan los aportes de Josema y Diego.
 
 | Integrante | Requisitos | Revisión asignada | Commit individual |
 |---|---|---|---|
-| IanEsco632 | R1, R3, R4 | Lista, nombre de la bebida y botón de agregar | Pendiente |
+| IanEsco632 | R1, R3, R4 | Productos y TarjetaBebida muestran la cantidad persistente por id | [2c8867e](https://github.com/IanEsco632/vivant/commit/2c8867e) |
 | Josema-53 | R2, R5, R6 | Foco, selección y búsqueda sin resultados | Pendiente |
 | DiegoAlcaciega10 | R4, R7 | Cantidad, persistencia y eliminación | Pendiente |
 
@@ -67,11 +67,13 @@ Lighthouse obtuvo 100/100 en el inicio (CLI, Chrome aislado, sin extensiones). [
 | Header | El aviso quedaba fuera de una región | El encabezado incluye el aviso. El enlace anuncia «Carrito, 1 unidad». [6d53b5c](https://github.com/IanEsco632/vivant/commit/6d53b5c) |
 | Carrito | axe detectó un salto de h1 a h3 | Cada bebida tiene h2. Cero infracciones al repetir en ambos tamaños. [1297024](https://github.com/IanEsco632/vivant/commit/1297024) |
 
+**Ian Escobar · Productos y TarjetaBebida.** Con Edge a 320 y 1440 px, axe-core registró 0 infracciones antes y 0 después. En ambas versiones Tab y Mayús+Tab permitieron volver al botón «Agregar al pedido: Mineral toronja», y Enter y Espacio sumaron dos unidades. [Antes](evidencias/ian/antes.png), al recargar se perdía el texto de la tarjeta. [Después](evidencias/ian/despues.png), el botón conserva su nombre y queda asociado a «2 en el carrito». La cantidad también se actualizó al reducir y desapareció al eliminar. [Corrección](https://github.com/IanEsco632/vivant/commit/2c8867e).
+
 ## 6. Pull requests y dificultades
 
 | Autor previsto | Revisor propuesto | PR, comentario, aprobación y fusión |
 |---|---|---|
-| IanEsco632 | Josema-53 | Pendiente |
+| IanEsco632 | Josema-53 | [PR 1](https://github.com/IanEsco632/vivant/pull/1) abierto. Pendientes comentario, aprobación y fusión. |
 | Josema-53 | DiegoAlcaciega10 | Pendiente |
 | DiegoAlcaciega10 | IanEsco632 | Pendiente |
 
@@ -83,7 +85,7 @@ Lighthouse obtuvo 100/100 en el inicio (CLI, Chrome aislado, sin extensiones). [
 
 | Herramienta | Usuario | Uso y cambios |
 |---|---|---|
-| Codex | Ian Escobar | Análisis de la consigna, adaptación de la tienda React existente, cambios en Figma, depuración, pruebas y redacción del borrador. |
+| Codex | Ian Escobar | Análisis de la consigna, adaptación de la tienda React existente, cambios en Figma, depuración, implementación del contador por bebida, pruebas automatizadas y redacción del borrador. |
 
 **Antes de entregar** · Completar el número y nombres, documentar aportes propios y enlazar los PR revisados. Actualizar el commit final y adjuntar las capturas de React DevTools con App y su estado, y de accesibilidad después de las fusiones. Comprobar los permisos del docente.
 

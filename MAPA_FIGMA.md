@@ -16,15 +16,15 @@ Responsables del taller por cuenta de GitHub. La tabla cubre el inicio y los con
 |---|---|---|---|---|---|
 | Tienda | App | ninguna | no | no | DiegoAlcaciega10 |
 | Cabecera web | Header | cantidad: number | no | no | DiegoAlcaciega10 |
-| Inicio | Inicio | onAgregar: function, bebidas: array | no | no | Josema-53 |
+| Inicio | Inicio | carrito: object, onAgregar: function, bebidas: array | no | no | Josema-53 |
 | Vitrina y promoción | Seccion | id opcional: string, title: string, descripcion: string, accion: ReactNode, promocion: boolean | sí | dos | IanEsco632 |
 | Categorías | Filtros | activo: string, onChange: function, opciones: object | no | sí | Josema-53 |
-| Cuadrícula | Productos | lista: array, onAgregar: function, amplia y vitrina: boolean | no | sí | IanEsco632 |
-| Tarjeta de bebida | TarjetaBebida | bebida: object, onAgregar: function | no | sí | IanEsco632 |
+| Cuadrícula | Productos | carrito: object, lista: array, onAgregar: function, amplia y vitrina: boolean | no | sí | IanEsco632 |
+| Tarjeta de bebida | TarjetaBebida | bebida: object, cantidad: number, onAgregar: function | no | sí | IanEsco632 |
 | Texto adaptable | Compacto | escritorio: ReactNode | sí | sí | Josema-53 |
 | Acción de navegación | Enlace | destino: string, clase: string | sí | sí | DiegoAlcaciega10 |
 | Pie | Footer | ninguna | no | no | DiegoAlcaciega10 |
-| Buscador | Buscar | onAgregar: function | no | no | Josema-53 |
+| Buscador | Buscar | carrito: object, onAgregar: function | no | no | Josema-53 |
 | Entrada | Campo | atributos de input | sí | sí | Josema-53 |
 | Título | Titulo | encabezado y sobre: string | sí | sí | Josema-53 |
 | Navegación | Miga | enlaces: array | no | sí | DiegoAlcaciega10 |
@@ -37,7 +37,7 @@ Responsables del taller por cuenta de GitHub. La tabla cubre el inicio y los con
 | Clave | bebida.id, estable aunque cambie el orden. |
 | Acción | Agregar al pedido desde una tarjeta. |
 | Dueño y resultado | App crea una copia del carrito con la nueva cantidad. Header muestra la suma y la tarjeta anuncia el resultado. |
-| Evento | onAgregar(id) llama a agregar en App y devuelve el mensaje. |
+| Evento | onAgregar(id) actualiza el carrito en App. Productos lee carrito[bebida.id] y pasa cantidad a TarjetaBebida. |
 | Condiciones | Lista vacía en búsqueda, carrito vacío y límite de 99 unidades. |
 | Filtro | Botones con aria-pressed. Inicio deriva la lista con filter durante el render. |
 | Efecto | useState(cargarCarrito) lee al iniciar y useEffect con [carrito] escribe en localStorage. La escritura es síncrona. El listener de hashchange sí se retira al desmontar. |
@@ -70,7 +70,7 @@ Base de comparación [c8632e7](https://github.com/IanEsco632/vivant/commit/c8632
 
 | Componente | Props | Responsable |
 |---|---|---|
-| Catalogo | categoriaInicial: string, onAgregar: function | Josema-53 |
+| Catalogo | carrito: object, categoriaInicial: string, onAgregar: function | Josema-53 |
 | Detalle | bebida: object, onAgregar: function | IanEsco632 |
 | Cantidad | valor: number, producto: string, onChange: function | DiegoAlcaciega10 |
 | Carrito | lineas: array, onCantidad y onEliminar: function | DiegoAlcaciega10 |
@@ -80,3 +80,7 @@ Base de comparación [c8632e7](https://github.com/IanEsco632/vivant/commit/c8632
 | Confirmacion | pedido: object | DiegoAlcaciega10 |
 | Cuenta | ninguna | Josema-53 |
 | Ayuda | seccion: string | Josema-53 |
+
+### Revisión de Ian Escobar · [PR 1](https://github.com/IanEsco632/vivant/pull/1)
+
+En Productos y TarjetaBebida se conservaron los nombres, la lista por id, la semántica y los módulos CSS. Se revisaron las props, la pureza, las regiones de anuncio y el dueño del estado. Antes, `const [confirmacion, setConfirmacion] = useState('')` se reiniciaba al desmontar la tarjeta. Ahora `cantidad={carrito[bebida.id] ?? 0}` refleja el estado de App. El botón queda asociado a la cantidad mediante aria-describedby cuando hay unidades. [Corrección 2c8867e](https://github.com/IanEsco632/vivant/commit/2c8867e).
