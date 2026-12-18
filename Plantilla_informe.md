@@ -85,7 +85,7 @@ Lighthouse obtuvo 100/100 en el inicio (CLI, Chrome aislado, sin extensiones). [
 | Herramienta | Usuario | Uso y cambios |
 |---|---|---|
 | Codex | Ian Escobar | Análisis de la consigna, adaptación de la tienda React existente, cambios en Figma, depuración, pruebas y redacción del borrador. |
-| Antigravity | DiegoAlcaciega10 | Análisis de la consigna frente al proyecto base, implementación guiada de vaciar carrito, mejoras de accesibilidad en Header y Carrito, y registro en mapa e informe. |
+| Antigravity | DiegoAlcaciega10 | Se utilizó para identificar y corregir errores, completar funcionalidades pendientes, mejorar el diseño y la accesibilidad de la interfaz, optimizar la organización del código y recibir recomendaciones para el desarrollo y la documentación del proyecto. |
 
 **Antes de entregar** · Completar el número y nombres, documentar aportes propios y enlazar los PR revisados. Actualizar el commit final y adjuntar las capturas de React DevTools con App y su estado, y de accesibilidad después de las fusiones. Comprobar los permisos del docente.
 
