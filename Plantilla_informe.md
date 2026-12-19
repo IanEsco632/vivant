@@ -75,7 +75,7 @@ Lighthouse obtuvo 100/100 en el inicio (CLI, Chrome aislado, sin extensiones). [
 
 | Autor previsto | Revisor propuesto | PR, comentario, aprobación y fusión |
 |---|---|---|
-| IanEsco632 | Josema-53 | [PR 1](https://github.com/IanEsco632/vivant/pull/1) · Josema verificó el contador y sugirió un valor por defecto para el carrito. Aprobado, pendiente de fusión. |
+| IanEsco632 | Josema-53 | [PR 1](https://github.com/IanEsco632/vivant/pull/1) · Josema verificó el contador y sugirió un valor por defecto para el carrito. Aprobado y fusionado por Josema-53. |
 | Josema-53 | DiegoAlcaciega10 | [PR #2](https://github.com/IanEsco632/vivant/pull/2) · Diego verificó el foco y el contador, dejó dos comentarios en Conversation y fusionó el PR. GitHub no registra una aprobación formal en Reviews. |
 | DiegoAlcaciega10 | IanEsco632 | [PR #3](https://github.com/IanEsco632/vivant/pull/3) · [Revisión aprobada](https://github.com/IanEsco632/vivant/pull/3#pullrequestreview-6419844150) y fusionada. Cancelar mantuvo las dos bebidas y el total. Al vaciar, el foco pasó al estado vacío. |
 
