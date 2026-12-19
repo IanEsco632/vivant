@@ -9,7 +9,7 @@
 | Equipo | Número pendiente. Ian Escobar, Josema-53 y DiegoAlcaciega10. |
 | Emprendimiento | Venta de agua natural, minerales saborizadas y té frío por unidad o pack. La compra es una simulación para clientes de la tienda. |
 | Diseño | [Inicio de Vivant en Figma](https://www.figma.com/design/6bGLqbcCDFRimZ1cUWFeP6?node-id=2-402) |
-| Repositorio | [IanEsco632/vivant](https://github.com/IanEsco632/vivant) · Privado |
+| Repositorio | [IanEsco632/vivant](https://github.com/IanEsco632/vivant) · Público |
 | Código revisado | [1297024](https://github.com/IanEsco632/vivant/commit/1297024) · Repetir la revisión tras fusionar los PR del equipo. |
 | Verificación | npm run lint y npm run build sin errores. |
 
@@ -87,7 +87,7 @@ Lighthouse obtuvo 100/100 en el inicio (CLI, Chrome aislado, sin extensiones). [
 
 | Herramienta | Usuario | Uso y cambios |
 |---|---|---|
-| Codex | Ian Escobar | Análisis de la consigna, adaptación de la tienda React existente, cambios en Figma, depuración, implementación del contador por bebida, pruebas automatizadas, revisión asistida del carrito, resolución de conflictos y redacción del borrador. |
+| Codex | Ian Escobar | Análisis de la consigna, adaptación de la tienda React existente, cambios en Figma, depuración, implementación del contador por bebida, pruebas automatizadas, revisión asistida del carrito y resolución de conflictos. |
 | Claude Code | Josema-53 | Revisión y corrección del código de Buscar y Filtros, manejo de los PR y del versionamiento en Git y GitHub. |
 | Antigravity | DiegoAlcaciega10 | Se utilizó para identificar y corregir errores, completar funcionalidades pendientes, mejorar el diseño y la accesibilidad de la interfaz, optimizar la organización del código y recibir recomendaciones para el desarrollo y la documentación del proyecto. |
 

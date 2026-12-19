@@ -4,7 +4,7 @@
 
 **Empieza por tu tarea** · [Ian](#ianesco632) · [Josema](#josema-53) · [Diego](#diegoalcaciega10) · [Cómo entregar tu aporte](#pasos-para-cada-integrante)
 
-Con Node.js 24 y npm instalados, clona el repositorio privado con una cuenta que tenga acceso.
+Con Node.js 24 y npm instalados, clona el repositorio público.
 
 ~~~sh
 git clone https://github.com/IanEsco632/vivant.git
@@ -65,7 +65,7 @@ Trabaja en [Header.jsx](src/components/Header.jsx), [Carrito.jsx](src/components
 
 ## Pasos para cada integrante
 
-1. Acepta la invitación al repositorio privado. Usa tu propia cuenta de GitHub. Si ya clonaste el proyecto, abre la terminal en la carpeta vivant. Con tus cambios previos guardados, ejecuta lo siguiente.
+1. Para contribuir, acepta la invitación como colaborador. Usa tu propia cuenta de GitHub. Si ya clonaste el proyecto, abre la terminal en la carpeta vivant. Con tus cambios previos guardados, ejecuta lo siguiente.
 
 ~~~sh
 git switch main
@@ -87,4 +87,4 @@ git switch -c taller/carrito         # Diego
 6. Ejecuta `npm run lint` y `npm run build`. Comprueba la consola del navegador. Si todo funciona, ejecuta `git push -u origin HEAD`. En GitHub abre **Compare & pull request** hacia main. Pide revisión a la persona indicada y añade el enlace del PR en la sección 6 del informe.
 7. Como revisor, prueba la rama del compañero, comenta una línea concreta en **Files changed** y solicita cambios si hacen falta. Cuando esté correcto, usa **Review changes → Approve** y fusiona el PR. El autor debe ser distinto del revisor.
 
-Tras las fusiones, actualicen el informe y las capturas de React DevTools y accesibilidad desde main. Verifiquen que el docente pueda abrir el repositorio privado y el diseño.
+Tras las fusiones, actualicen el informe y las capturas de React DevTools y accesibilidad desde main. Verifiquen que el docente pueda abrir el repositorio y el diseño.
