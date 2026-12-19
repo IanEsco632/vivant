@@ -9,7 +9,7 @@ import e from './Catalogo.module.css'
 const compras = [['todas', 'Todas las presentaciones'], ['unidad', 'Por unidad'], ['pack', 'Packs']]
 const volumenes = [['hasta', 'Hasta 625 ml'], ['mas', 'Más de 625 ml']]
 
-export default function Catalogo({ categoriaInicial, onAgregar }) {
+export default function Catalogo({ carrito, categoriaInicial, onAgregar }) {
   const [categoria, setCategoria] = useState(categoriaInicial)
   const [compra, setCompra] = useState('todas')
   const [tamanos, setTamanos] = useState([])
@@ -63,7 +63,7 @@ export default function Catalogo({ categoriaInicial, onAgregar }) {
             <button className={e.sutil} type="reset">Limpiar filtros</button>
           </form>
         </details>
-        <Productos lista={lista} onAgregar={onAgregar} />
+        <Productos carrito={carrito} lista={lista} onAgregar={onAgregar} />
       </div>
     </div>
   )

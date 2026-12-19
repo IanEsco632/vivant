@@ -6,7 +6,7 @@ import Titulo from './Titulo.jsx'
 import { filtrarBebidas } from '../data/bebidas.js'
 import e from './Buscar.module.css'
 
-export default function Buscar({ onAgregar }) {
+export default function Buscar({ carrito, onAgregar }) {
   const [buscar, setBuscar] = useState('')
   const campo = useRef(null)
   const lista = filtrarBebidas({ buscar })
@@ -29,7 +29,7 @@ export default function Buscar({ onAgregar }) {
       <p id="buscar-total" className={e.total} aria-live="polite" aria-atomic="true">
         {total === 1 ? '1 bebida encontrada' : total + ' bebidas encontradas'}
       </p>
-      <Productos lista={lista} onAgregar={onAgregar} amplia />
+      <Productos carrito={carrito} lista={lista} onAgregar={onAgregar} amplia />
     </div>
   )
 }
